@@ -229,5 +229,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"019",
+    "slug":"hare-and-hounds",
+    "title":{"en":"Hare and Hounds","he":"ארנב וכלבים"},
+    "description":{"en":"Trap the hare or escape past the hounds.","he":"לכדו את הארנב או ברחו מעבר לכלבים."},
+    "category":"Board strategy",
+    "path":"games/019-hare-and-hounds/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
