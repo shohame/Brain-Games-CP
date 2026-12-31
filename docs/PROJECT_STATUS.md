@@ -6,10 +6,10 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 82
+- Completed games: 83
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 38
+- Pending games: 37
 - Current game: none
 - Pending games: 80
 - Current game: none
@@ -55,7 +55,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 083 (attribute-matching)
+- Next game after bootstrap: 084 (klondike)
+- Last test run: 2026-12-31 - game 083 validator passed, 409 unit tests passed and 168/168 E2E tests passed
 - Last test run: 2026-12-31 - game 082 validator passed, 403 unit tests passed and 166/166 E2E tests passed
 - Last test run: 2026-12-31 - game 081 validator passed, 398 unit tests passed and 164/164 E2E tests passed
 - Last test run: 2026-12-31 - game 080 validator passed, 393 unit tests passed and 162/162 E2E tests passed
@@ -97,6 +98,11 @@
 
 ## Current work
 - ID: none
+- Phase/steps completed: game 083 implementation, tests, registry and documentation complete
+- Files under work: none (game 083 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 084
+- Test evidence: validator passed; unit 409/409 passed; E2E 168/168 passed
+- Resume action: commit and push game 083, verify the remote, then implement Klondike Solitaire.
 - Phase/steps completed: game 082 implementation, tests, registry and documentation complete
 - Files under work: none (game 082 milestone ready to commit)
 - Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 083

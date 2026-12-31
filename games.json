@@ -933,5 +933,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"083",
+    "slug":"attribute-matching",
+    "title":{"en":"Attribute Matching","he":"התאמת תכונות"},
+    "description":{"en":"Select triples in which every attribute is all same or all different.","he":"בחרו שלישיות שבהן כל תכונה זהה לחלוטין או שונה לחלוטין."},
+    "category":"Cards and memory",
+    "path":"games/083-attribute-matching/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
