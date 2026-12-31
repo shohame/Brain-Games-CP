@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("completes path",async({page})=>{await page.goto("/games/110-numbrix/");for(let i=1;i<=9;i++)await page.getByRole("button",{name:String(i),exact:true}).click();await expect(page.locator("#status")).toHaveText("Path complete!")});

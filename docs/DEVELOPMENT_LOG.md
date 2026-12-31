@@ -117,6 +117,7 @@ Append one entry per completed milestone or explicit WIP checkpoint. The actual 
 | 2026-12-31 | Game 107 | Added and published Black Box Deduction with two hidden atoms | Targeted unit/browser checks passed | Commit and push game 107, then implement game 108 |
 | 2026-12-31 | Game 108 | Added and published Einstein Logic Puzzle with fixed Red-Blue-Green mapping | Targeted unit/browser checks passed | Commit and push game 108, then implement game 109 |
 | 2026-12-31 | Game 109 | Added and published Hidato with fixed consecutive 1-9 sequence | Targeted unit/browser checks passed | Commit and push game 109, then implement game 110 |
+| 2026-12-31 | Game 110 | Added and published Numbrix with fixed consecutive 1-9 path | Targeted unit/browser checks passed | Commit and push game 110, then implement game 111 |
 | 2026-12-31 | Game 093 | Added and published Concentration Numbers with a fixed reproducible sequence | Completion gates pending final batch verification | Commit and push game 093, then implement game 094 |
 | 2026-12-31 | Game 092 | Added and published Mahjong Solitaire with matching exposed tiles | Completion gates pending final run | Commit and push game 092, then implement game 093 |
 | 2026-12-31 | Game 091 | Added and published Clock Solitaire with twelve fixed clock positions | Completion gates pending final run | Commit and push game 091, then implement game 092 |
