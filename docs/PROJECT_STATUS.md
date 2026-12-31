@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 88
+- Completed games: 89
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 37
@@ -55,7 +55,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 089 (tripeaks-solitaire)
+- Next game after bootstrap: 090 (accordion-solitaire)
+- Last test run: 2026-12-31 - game 089 validator passed, 430 unit tests passed and 180/180 E2E tests passed
 - Last test run: 2026-12-31 - game 088 validator passed, 427 unit tests passed and 178/178 E2E tests passed
 - Last test run: 2026-12-31 - game 087 validator passed, 424 unit tests passed and 176/176 E2E tests passed
 - Last test run: 2026-12-31 - game 086 validator passed, 420 unit tests passed and 174/174 E2E tests passed
@@ -102,6 +103,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
+- ID: none
+- Phase/steps completed: game 089 implementation, tests, registry and documentation complete
+- Files under work: none (game 089 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 090
+- Test evidence: validator passed; unit 430/430 passed; E2E 180/180 passed
+- Resume action: commit and push game 089, verify the remote, then implement Accordion Solitaire.
 - ID: none
 - Phase/steps completed: game 088 implementation, tests, registry and documentation complete
 - Files under work: none (game 088 milestone ready to commit)

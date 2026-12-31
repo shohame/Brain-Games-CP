@@ -999,5 +999,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"089",
+    "slug":"tripeaks-solitaire",
+    "title":{"en":"TriPeaks Solitaire","he":"טרי-פיקס סוליטר"},
+    "description":{"en":"Clear exposed cards on three peaks using rank-adjacent moves.","he":"נקה קלפים חשופים בשלושה פסגות באמצעות מהלכי דירוג סמוכים."},
+    "category":"Cards and memory",
+    "path":"games/089-tripeaks-solitaire/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
