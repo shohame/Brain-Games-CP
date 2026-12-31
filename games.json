@@ -108,5 +108,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"008",
+    "slug":"gomoku",
+    "title":{"en":"Gomoku","he":"גומוקו"},
+    "description":{"en":"Place stones and align five in a row.","he":"הניחו אבנים וצרו רצף של חמישה."},
+    "category":"Board strategy",
+    "path":"games/008-gomoku/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
