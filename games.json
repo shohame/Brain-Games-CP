@@ -152,5 +152,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"012",
+    "slug":"dots-and-boxes",
+    "title":{"en":"Dots and Boxes","he":"נקודות וריבועים"},
+    "description":{"en":"Draw edges and complete the most boxes.","he":"סרטטו קווים והשיגו את מרבית הריבועים."},
+    "category":"Board strategy",
+    "path":"games/012-dots-and-boxes/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
