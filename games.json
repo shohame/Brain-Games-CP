@@ -240,5 +240,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"020",
+    "slug":"konane",
+    "title":{"en":"Konane","he":"קוננה"},
+    "description":{"en":"Remove a starting stone and jump opposing stones orthogonally.","he":"הסירו אבן ראשונית וקפצו על אבנים יריבות אנכית ואופקית."},
+    "category":"Board strategy",
+    "path":"games/020-konane/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]

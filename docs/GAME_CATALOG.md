@@ -25,7 +25,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 017 | Alquerque | alquerque | Board strategy | complete | Move along connected grid and capture opposing stones by jumping. |
 | 018 | Fox and Geese | fox-and-geese | Board strategy | complete | Asymmetric game: herding geese immobilize the fox; the fox jumps to reduce the flock. |
 | 019 | Hare and Hounds | hare-and-hounds | Board strategy | complete | Hounds advance to trap the hare, which wins by escaping past them or forcing a stalemate under stated rules. |
-| 020 | Konane | konane | Board strategy | pending | Remove starting stones then alternate orthogonal jumps over opposing stones; no legal move loses. |
+| 020 | Konane | konane | Board strategy | complete | Remove starting stones then alternate orthogonal jumps over opposing stones; no legal move loses. |
 | 021 | Sudoku | sudoku | Logic grids | pending | Fill rows, columns and 3x3 boxes with 1-9 without repeats; generate or verify unique solutions. |
 | 022 | Kakuro | kakuro | Logic grids | pending | Fill runs with distinct digits 1-9 whose sums equal clues in both directions. |
 | 023 | Arithmetic Cage Grid | arithmetic-grid | Logic grids | pending | Fill Latin-square digits so cages meet target arithmetic operations; validate unique solutions. |
