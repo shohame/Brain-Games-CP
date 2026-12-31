@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("climbs ladder",async({page})=>{await page.goto("/games/096-word-ladder/");await page.getByRole("button",{name:"COT",exact:true}).click();await page.getByRole("button",{name:"DOT",exact:true}).click();await expect(page.locator("#status")).toHaveText("DOT reached!")});

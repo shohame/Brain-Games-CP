@@ -101,7 +101,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 093 | Concentration Numbers | number-memory | Cards and memory | complete | View numbered positions briefly then select in ascending or specified order; adapt difficulty. | View numbered positions briefly then select in ascending or specified order; adapt difficulty. |
 | 094 | Visual Pattern Recall | visual-pattern-recall | Cards and memory | complete | Memorize highlighted grid pattern and reproduce exact locations. | Memorize highlighted grid pattern, reproduce after hiding; grade exactness and avoid color-only cues. |
 | 095 | Sequence Reconstruction | sequence-reconstruction | Cards and memory | complete | Reorder shuffled symbols from a briefly shown sequence or logical clues. | Reorder shuffled symbols from a briefly presented sequence or logical ordering clues. |
-| 096 | Word Ladder | word-ladder | Cards and memory | pending | Change one letter per step to reach target through valid same-length words; use licensed/local bilingual word sets. |
+| 096 | Word Ladder | word-ladder | Cards and memory | complete | Change one letter per step to reach target using valid same-length words. | Change one letter per step to reach target through valid same-length words; use licensed/local bilingual word sets. |
 | 097 | Anagrams | anagrams | Cards and memory | pending | Rearrange letters into valid target words from an original or licensed word bank. |
 | 098 | Hangman | hangman | Cards and memory | pending | Guess letters of a hidden word before mistakes run out; use neutral educational visuals. |
 | 099 | Word Search | word-search | Cards and memory | pending | Find hidden listed words on generated grid including localized directions and keyboard/touch. |

@@ -1076,5 +1076,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"096",
+    "slug":"word-ladder",
+    "title":{"en":"Word Ladder","he":"סולמות מילים"},
+    "description":{"en":"Change one letter per step to reach DOT through CAT and COT.","he":"שנו אות אחת בכל צעד כדי להגיע מ-CAT ל-DOT דרך COT."},
+    "category":"Cards and memory",
+    "path":"games/096-word-ladder/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
