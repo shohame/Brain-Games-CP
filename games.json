@@ -372,5 +372,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"032",
+    "slug":"skyscrapers",
+    "title":{"en":"Skyscrapers","he":"גורדי שחקים"},
+    "description":{"en":"Fill heights and satisfy edge visibility clues.","he":"מלאו גבהים וקיימו רמזי ראייה מהקצוות."},
+    "category":"Logic grids",
+    "path":"games/032-skyscrapers/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

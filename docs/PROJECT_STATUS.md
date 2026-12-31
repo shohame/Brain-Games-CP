@@ -6,25 +6,26 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 31
+- Completed games: 32
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 89
+- Pending games: 88
 - Current game: none
-- Next action: implement game 032 (skyscrapers).
-- Next game after bootstrap: 032 (skyscrapers)
+- Next action: implement game 033 (binary-puzzle).
+- Next game after bootstrap: 033 (binary-puzzle)
+- Last test run: 2026-12-31 - game 032 validator passed, 159 unit tests passed and 66 E2E tests passed
 - Last test run: 2026-12-31 - game 031 validator passed, 154 unit tests passed and 64 E2E tests passed
 - Optional artwork backlog: none yet (not a release blocker)
 - Unresolved blockers: GitHub Pages is not enabled/configured for GitHub Actions
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
-- ID: 031
-- Phase/steps completed: game 031 implementation, tests, registry and documentation complete
-- Files under work: none (game 031 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 032
-- Test evidence: validator passed; unit 154/154 passed; E2E 64/64 passed
-- Resume action: commit and push game 031, verify the remote, then implement Skyscrapers.
+- ID: 032
+- Phase/steps completed: game 032 implementation, tests, registry and documentation complete
+- Files under work: none (game 032 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 033
+- Test evidence: validator passed; unit 159/159 passed; E2E 66/66 passed
+- Resume action: commit and push game 032, verify the remote, then implement Binary Puzzle.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.
