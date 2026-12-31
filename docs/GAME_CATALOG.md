@@ -19,7 +19,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 011 | Hex | hex | Board strategy | complete | Place colored stones on a hex grid; connect opposite sides assigned to each player. |
 | 012 | Dots and Boxes | dots-and-boxes | Board strategy | complete | Draw one edge per turn; close a box to score and take another turn; most boxes wins. |
 | 013 | Maze Race | maze-race | Board strategy | complete | Race pawns across a board while placing walls that preserve a path for both players. |
-| 014 | Oware | oware | Board strategy | pending | Sow seeds around pits and capture under the selected traditional Oware rules, including starvation rules. |
+| 014 | Oware | oware | Board strategy | complete | Sow seeds around pits and capture under the selected traditional Oware rules, including starvation rules. |
 | 015 | Kalah | kalah | Board strategy | pending | Sow seeds into pits and own store; extra turns and opposite-pit captures; most seeds wins. |
 | 016 | Fanorona | fanorona | Board strategy | pending | Move pieces on connected grid; capture by approach or withdrawal; document capture chain constraints. |
 | 017 | Alquerque | alquerque | Board strategy | pending | Move along connected grid and capture opposing stones by jumping. |

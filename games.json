@@ -174,5 +174,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"014",
+    "slug":"oware",
+    "title":{"en":"Oware","he":"אווארה"},
+    "description":{"en":"Sow seeds and capture from the opposing row.","he":"פזרו זרעים ולכדו מהשורה היריבה."},
+    "category":"Board strategy",
+    "path":"games/014-oware/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
