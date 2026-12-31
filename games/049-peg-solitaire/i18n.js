@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Peg Solitaire",rules:"Jump a peg over an adjacent peg into an empty hole.",restart:"Restart",win:"Only one peg remains!",draw:"No more jumps remain.",home:"All games"},he:{title:"סוליטר יתדות",rules:"קפצו יתד מעל יתד סמוכה לתוך חור ריק.",restart:"התחלה מחדש",win:"נשאר יתד אחד!",draw:"לא נשארו קפיצות.",home:"כל המשחקים"}};

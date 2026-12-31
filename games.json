@@ -559,5 +559,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"049",
+    "slug":"peg-solitaire",
+    "title":{"en":"Peg Solitaire","he":"סוליטר יתדות"},
+    "description":{"en":"Jump pegs to leave one remaining peg.","he":"קפצו יתדות והשאירו יתד אחד בלבד."},
+    "category":"Spatial puzzles",
+    "path":"games/049-peg-solitaire/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
