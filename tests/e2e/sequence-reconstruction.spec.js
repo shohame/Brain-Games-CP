@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("reconstructs sequence",async({page})=>{await page.goto("/games/095-sequence-reconstruction/");for(const s of["A","B","C","D"])await page.getByRole("button",{name:s,exact:true}).click();await expect(page.locator("#status")).toHaveText("Reconstructed!")});
