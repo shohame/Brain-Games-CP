@@ -548,5 +548,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"048",
+    "slug":"sliding-blocks",
+    "title":{"en":"Sliding Blocks","he":"בלוקים נעים"},
+    "description":{"en":"Move mixed-size blocks into a target configuration.","he":"הזיזו בלוקים ממגוון גדלים למבנה המטרה."},
+    "category":"Spatial puzzles",
+    "path":"games/048-sliding-blocks/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

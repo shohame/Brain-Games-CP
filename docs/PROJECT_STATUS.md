@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 47
+- Completed games: 48
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 81
@@ -27,8 +27,11 @@
 - Current game: none
 - Pending games: 73
 - Current game: none
-- Next action: implement game 048 (sliding-blocks).
-- Next game after bootstrap: 048 (sliding-blocks)
+- Pending games: 72
+- Current game: none
+- Next action: implement game 049 (peg-solitaire).
+- Next game after bootstrap: 049 (peg-solitaire)
+- Last test run: 2026-12-31 - game 048 validator passed, 226 unit tests passed and 98 E2E tests passed
 - Last test run: 2026-12-31 - game 047 validator passed, 223 unit tests passed and 96 E2E tests passed
 - Last test run: 2026-12-31 - game 046 validator passed, 220 unit tests passed and 94 E2E tests passed
 - Last test run: 2026-12-31 - game 045 validator passed, 216 unit tests passed and 92 E2E tests passed
@@ -43,12 +46,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
-- ID: 047
-- Phase/steps completed: game 047 implementation, tests, registry and documentation complete
-- Files under work: none (game 047 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 048
-- Test evidence: validator passed; unit 223/223 passed; E2E 96/96 passed
-- Resume action: commit and push game 047, verify the remote, then implement Sliding Blocks.
+- ID: 048
+- Phase/steps completed: game 048 implementation, tests, registry and documentation complete
+- Files under work: none (game 048 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 049
+- Test evidence: validator passed; unit 226/226 passed; E2E 98/98 passed
+- Resume action: commit and push game 048, verify the remote, then implement Peg Solitaire.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

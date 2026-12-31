@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Sliding Blocks",rules:"Move the large block into the marked target area.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"בלוקים נעים",rules:"הזיזו את הבלוק הגדול לאזור המטרה המסומן.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};
