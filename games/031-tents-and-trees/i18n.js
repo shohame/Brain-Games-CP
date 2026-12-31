@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Tents and Trees",rules:"Place tents beside trees; tents cannot touch each other.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"אוהלים ועצים",rules:"הציבו אוהלים ליד עצים; אוהלים אינם יכולים לגעת זה בזה.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

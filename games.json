@@ -361,5 +361,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"031",
+    "slug":"tents-and-trees",
+    "title":{"en":"Tents and Trees","he":"אוהלים ועצים"},
+    "description":{"en":"Pair trees with orthogonally adjacent tents.","he":"חברו כל עץ לאוהל סמוך אנכית או אופקית."},
+    "category":"Logic grids",
+    "path":"games/031-tents-and-trees/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
