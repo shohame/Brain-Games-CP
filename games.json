@@ -823,5 +823,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"073",
+    "slug":"monty-hall",
+    "title":{"en":"Monty Hall Simulator","he":"סימולטור מונטי הול"},
+    "description":{"en":"Choose a door, observe a valid host reveal and keep or switch.","he":"בחרו דלת, ראו חשיפה חוקית על ידי המארח והחליטו להישאר או להחליף."},
+    "category":"Math and deduction",
+    "path":"games/073-monty-hall/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
