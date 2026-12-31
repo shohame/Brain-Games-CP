@@ -124,6 +124,7 @@ Append one entry per completed milestone or explicit WIP checkpoint. The actual 
 | 2026-12-31 | Game 114 | Added and published Kropki Sudoku with fixed adjacent relationships | Targeted browser check passed | Commit and push game 114, then implement game 115 |
 | 2026-12-31 | Game 115 | Added and published Four Color Map with fixed neighboring regions | Targeted browser check passed | Commit and push game 115, then implement game 116 |
 | 2026-12-31 | Game 116 | Added and published Hamiltonian Path with all five nodes visited once | Targeted unit/browser checks passed | Commit and push game 116, then implement game 117 |
+| 2026-12-31 | Game 117 | Added and published Euler Trail with a fixed four-edge cycle | Targeted unit/browser checks passed | Commit and push game 117, then implement game 118 |
 | 2026-12-31 | Game 093 | Added and published Concentration Numbers with a fixed reproducible sequence | Completion gates pending final batch verification | Commit and push game 093, then implement game 094 |
 | 2026-12-31 | Game 092 | Added and published Mahjong Solitaire with matching exposed tiles | Completion gates pending final run | Commit and push game 092, then implement game 093 |
 | 2026-12-31 | Game 091 | Added and published Clock Solitaire with twelve fixed clock positions | Completion gates pending final run | Commit and push game 091, then implement game 092 |

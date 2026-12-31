@@ -1307,5 +1307,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"117",
+    "slug":"euler-trail",
+    "title":{"en":"Euler Trail","he":"מסלול אוילר"},
+    "description":{"en":"Traverse every fixed edge exactly once.","he":"עברו על כל קשת קבועה בדיוק פעם אחת."},
+    "category":"Additional classics",
+    "path":"games/117-euler-trail/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

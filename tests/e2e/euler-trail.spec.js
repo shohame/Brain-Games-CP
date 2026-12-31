@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("uses edges",async({page})=>{await page.goto("/games/117-euler-trail/");for(let i=0;i<4;i++)await page.locator("#edges button").nth(i).click();await expect(page.locator("#status")).toHaveText("Trail complete!")});
