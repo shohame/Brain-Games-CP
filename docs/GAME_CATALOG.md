@@ -8,7 +8,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 |---|---|---|---|---|---|---|
 | 001 | Tic Tac Toe | tic-tac-toe | Board strategy | complete | Alternate X and O on a 3x3 board; form three aligned marks before the opponent, otherwise draw. |
 | 002 | Four in a Row | connect-four | Board strategy | complete | Drop discs into a 7x6 grid under gravity; first to align four wins. |
-| 003 | Tower of Hanoi | tower-of-hanoi | Board strategy | pending | Move disks between three pegs, one at a time, never placing a larger disk on a smaller one. |
+| 003 | Tower of Hanoi | tower-of-hanoi | Board strategy | complete | Move disks between three pegs, one at a time, never placing a larger disk on a smaller one. |
 | 004 | Wolf Sheep and Carrot | river-crossing | Board strategy | pending | Ferry wolf, sheep and carrot with a farmer and one-item boat without leaving a dangerous pair alone. |
 | 005 | Checkers | checkers | Board strategy | pending | Move diagonally, capture by jumping and promote to kings; document the chosen draughts variant. |
 | 006 | Chess | chess | Board strategy | pending | Standard chess: legal movement, checkmate/draw, promotion, castling and en passant; legal moves verified. |

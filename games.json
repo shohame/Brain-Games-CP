@@ -32,5 +32,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "003",
+    "slug": "tower-of-hanoi",
+    "title": {
+      "en": "Tower of Hanoi",
+      "he": "מגדלי האנוי"
+    },
+    "description": {
+      "en": "Move the full disk stack to the right peg in the fewest moves.",
+      "he": "העבירו את כל ערימת הדיסקים לעמודה הימנית במספר המהלכים הקטן ביותר."
+    },
+    "category": "Board strategy",
+    "path": "games/003-tower-of-hanoi/index.html",
+    "status": "complete",
+    "difficulty": [],
+    "modes": ["solo"]
   }
 ]
