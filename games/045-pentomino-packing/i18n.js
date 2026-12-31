@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Pentomino Packing",rules:"Cycle cells into four five-cell target regions.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"אריזת פנטומינו",rules:"החליפו תאים לארבעה אזורים בני חמש תאים.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

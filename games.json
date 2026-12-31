@@ -515,5 +515,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"045",
+    "slug":"pentomino-packing",
+    "title":{"en":"Pentomino Packing","he":"אריזת פנטומינו"},
+    "description":{"en":"Fill a target with fixed five-cell regions.","he":"מלאו יעד באזורים בני חמש תאים."},
+    "category":"Spatial puzzles",
+    "path":"games/045-pentomino-packing/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

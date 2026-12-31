@@ -50,7 +50,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 042 | Eight Puzzle | eight-puzzle | Spatial puzzles | complete | Solve the 3x3 sliding variant with move-optimal challenges; count related variant separately from distinct mechanics. |
 | 043 | Sokoban | sokoban | Spatial puzzles | complete | Push crates to goals, never pull or push multiple crates; generate original solvable levels. |
 | 044 | Tangram | tangram | Spatial puzzles | complete | Manipulate seven geometric pieces to fill target silhouettes without overlaps; original targets. |
-| 045 | Pentomino Packing | pentomino-packing | Spatial puzzles | pending | Rotate/reflect five-cell shapes to tile target region exactly with no overlap. |
+| 045 | Pentomino Packing | pentomino-packing | Spatial puzzles | complete | Rotate/reflect five-cell shapes to tile target region exactly with no overlap. |
 | 046 | Traffic Sliding Puzzle | traffic-puzzle | Spatial puzzles | pending | Slide vehicles along their axes to open an exit for the target vehicle; create original solvable layouts. |
 | 047 | Klotski | klotski | Spatial puzzles | pending | Slide mixed-size blocks through free space until a specified large block reaches its goal. |
 | 048 | Unblock Sliding Blocks | sliding-blocks | Spatial puzzles | pending | Move blocks of assorted orientations or shapes into target configurations; different objective from a single traffic exit. |
