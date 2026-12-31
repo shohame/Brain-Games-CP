@@ -32,7 +32,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 024 | Futoshiki | futoshiki | Logic grids | complete | Fill Latin-square numbers respecting marked less-than and greater-than relations. |
 | 025 | Nonogram | nonogram | Logic grids | complete | Shade cells so contiguous run lengths match row and column clues. |
 | 026 | Hitori | hitori | Logic grids | complete | Shade duplicates so unshaded rows/columns have no repeats, shaded cells are nonadjacent and white area is connected. |
-| 027 | Hashiwokakero | hashiwokakero | Logic grids | pending | Join numbered islands using one or two straight bridges without crossing; all islands form a connected network. |
+| 027 | Hashiwokakero | hashiwokakero | Logic grids | complete | Join numbered islands using one or two straight bridges without crossing; all islands form a connected network. |
 | 028 | Nurikabe | nurikabe | Logic grids | pending | Shade a connected river with no 2x2 black block; white islands contain one clue and its specified area. |
 | 029 | Slitherlink | slitherlink | Logic grids | pending | Form a single closed loop along grid edges; each number states adjacent loop-edge count. |
 | 030 | Akari | akari | Logic grids | pending | Place lamps in white squares, light all white cells, obey numbered walls and avoid lamps illuminating each other. |

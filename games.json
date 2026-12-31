@@ -317,5 +317,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"027",
+    "slug":"hashiwokakero",
+    "title":{"en":"Hashiwokakero","he":"האשיוקאקרו"},
+    "description":{"en":"Join numbered islands with straight bridges.","he":"חברו איים ממוספרים בגשרים ישרים."},
+    "category":"Logic grids",
+    "path":"games/027-hashiwokakero/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
