@@ -1296,5 +1296,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"116",
+    "slug":"hamiltonian-path",
+    "title":{"en":"Hamiltonian Path","he":"מסלול המילטוני"},
+    "description":{"en":"Traverse every vertex exactly once in a fixed graph.","he":"עברו על כל הקודקודים בדיוק פעם אחת בגרף קבוע."},
+    "category":"Additional classics",
+    "path":"games/116-hamiltonian-path/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

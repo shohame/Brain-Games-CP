@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("visits nodes",async({page})=>{await page.goto("/games/116-hamiltonian-path/");for(let i=1;i<=5;i++)await page.getByRole("button",{name:String(i),exact:true}).click();await expect(page.locator("#status")).toHaveText("Path complete!")});
