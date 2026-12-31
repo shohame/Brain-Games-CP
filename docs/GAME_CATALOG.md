@@ -87,7 +87,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 079 | Hackenbush | hackenbush | Math and deduction | complete | Cut legal colored graph edges and remove edges disconnected from ground; no legal move loses. |
 | 080 | Game of Fifteen | game-of-fifteen | Math and deduction | complete | Draft numbers 1-9 alternately; first to own a triple totaling 15 wins; recognize isomorphism to tic-tac-toe. |
 | 081 | Memory Pairs | memory-pairs | Cards and memory | complete | Flip two hidden cards, collect matching pairs, remember locations; score moves or multiplayer matches. |
-| 082 | Sequence Repeat | sequence-repeat | Cards and memory | pending | Observe growing symbol sequences and reproduce them in order; feedback not dependent on sound/color alone. |
+| 082 | Sequence Repeat | sequence-repeat | Cards and memory | complete | Observe growing symbol sequences and reproduce them in order; feedback not dependent on sound/color alone. |
 | 083 | Attribute Matching | attribute-matching | Cards and memory | pending | Select triples in which each attribute is either all same or all different; use original abstract symbols. |
 | 084 | Klondike Solitaire | klondike | Cards and memory | pending | Build ascending suit foundations with tableau descending alternating colors and documented draw mode. |
 | 085 | FreeCell | freecell | Cards and memory | pending | Build suit foundations using tableau alternating sequences and free cells; move capacity enforced. |

@@ -922,5 +922,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"082",
+    "slug":"sequence-repeat",
+    "title":{"en":"Sequence Repeat","he":"חזרה על רצף"},
+    "description":{"en":"Observe a growing symbol sequence and reproduce it in order.","he":"צפו ברצף סמלים גדל וחזרו עליו לפי הסדר."},
+    "category":"Cards and memory",
+    "path":"games/082-sequence-repeat/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

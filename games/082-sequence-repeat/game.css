@@ -1,0 +1,1 @@
+.game-main{padding-bottom:3rem;text-align:center}.sequence,.keys{display:flex;justify-content:center;gap:.5rem;margin:1.25rem}.sequence span,.keys button{width:64px;height:64px;border:2px solid var(--color-border);border-radius:12px;display:grid;place-items:center;font-size:1.25rem;font-weight:900}.status{min-height:3rem;font-weight:800}
