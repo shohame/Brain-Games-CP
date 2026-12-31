@@ -592,5 +592,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"052",
+    "slug":"eight-queens",
+    "title":{"en":"Eight Queens","he":"שמונה מלכות"},
+    "description":{"en":"Place eight queens so no pair attacks.","he":"הציבו שמונה מלכות בלי זוגות שתוקפים."},
+    "category":"Spatial puzzles",
+    "path":"games/052-eight-queens/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

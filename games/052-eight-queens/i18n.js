@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Eight Queens",rules:"Place eight queens so no pair attacks along a row, column or diagonal.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"שמונה מלכות",rules:"הציבו שמונה מלכות בלי זוגות שתוקפים בשורה, עמודה או אלכסון.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

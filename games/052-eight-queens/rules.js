@@ -1,0 +1,4 @@
+export const SIZE=8,SOLUTION=new Set([0,12,23,29,34,46,49,59]);
+export function createInitialState(){return{queens:Array(64).fill(false),outcome:null,winner:null}}
+export function toggleQueen(state,index){if(!Number.isInteger(index)||index<0||index>=64)throw new RangeError("Invalid square");const queens=state.queens.slice();queens[index]=!queens[index];let valid=true;for(let i=0;i<64;i++)if(queens[i]){const r=Math.floor(i/8),c=i%8;for(let j=i+1;j<64;j++)if(queens[j]){const rr=Math.floor(j/8),cc=j%8;if(rr===r||cc===c||Math.abs(rr-r)===Math.abs(cc-c))valid=false}}const solved=valid&&queens.every((v,i)=>SOLUTION.has(i)?v:!v);return{queens,outcome:solved?"win":null,winner:solved?"player":null}}
+export function evaluateState(state){const solved=state.queens.every((v,i)=>SOLUTION.has(i)?v:!v);return solved?{outcome:"win",winner:"player"}:{outcome:null,winner:null}}
