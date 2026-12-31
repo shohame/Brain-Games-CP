@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Masyu",rules:"Toggle loop cells to form a single closed loop through the clues.",restart:"Restart",solved:"Loop solved!",home:"All games"},he:{title:"Masyu",rules:"החליפו תאי לולאה כדי ליצור לולאה יחידה סביב הרמזים.",restart:"התחלה מחדש",solved:"הלולאה נפתרה!",home:"כל המשחקים"}};
