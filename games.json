@@ -878,5 +878,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player"]
+  },
+  {
+    "id":"078",
+    "slug":"chomp",
+    "title":{"en":"Chomp","he":"צ׳ומפ"},
+    "description":{"en":"Choose a cell and consume it with all cells below and to the right.","he":"בחרו תא ותאכלו אותו עם כל התאים מתחת ומימין."},
+    "category":"Math and deduction",
+    "path":"games/078-chomp/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player"]
   }
 ]

@@ -6,11 +6,10 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 77
-- In-progress games: 0
+- Completed games: 78
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 43
+- Pending games: 42
 - Current game: none
 - Pending games: 80
 - Current game: none
@@ -56,7 +55,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 078 (chomp)
+- Next game after bootstrap: 079 (hackenbush)
+- Last test run: 2026-12-31 - game 078 validator passed, 384 unit tests passed and 158/158 E2E tests passed
 - Last test run: 2026-12-31 - game 077 validator passed, 379 unit tests passed and 156/156 E2E tests passed
 - Last test run: 2026-12-31 - game 076 validator passed, 373 unit tests passed and 154/154 E2E tests passed
 - Last test run: 2026-12-31 - game 075 validator passed, 367 unit tests passed and 152/152 E2E tests passed
@@ -93,11 +93,11 @@
 
 ## Current work
 - ID: none
-- Phase/steps completed: game 077 implementation, tests, registry and documentation complete
-- Files under work: none (game 077 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 078
-- Test evidence: validator passed; unit 379/379 passed; E2E 156/156 passed
-- Resume action: commit and push game 077, verify the remote, then implement Chomp.
+- Phase/steps completed: game 078 implementation, tests, registry and documentation complete
+- Files under work: none (game 078 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 079
+- Test evidence: validator passed; unit 384/384 passed; E2E 158/158 passed
+- Resume action: commit and push game 078, verify the remote, then implement Hackenbush.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

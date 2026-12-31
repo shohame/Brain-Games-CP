@@ -83,7 +83,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 075 | Wythoff Nim | wythoff-nim | Math and deduction | complete | Remove any positive number from one of two heaps or equally from both; last move wins. |
 | 076 | Kayles | kayles | Math and deduction | complete | Knock down one pin or adjacent pair; remaining segments are independent; last move wins. |
 | 077 | Sprouts | sprouts | Math and deduction | complete | Draw noncrossing lines between dots, adding a dot per move; maximum degree three; no legal move loses. |
-| 078 | Chomp | chomp | Math and deduction | pending | Choose a grid cell and consume it with all cells above/right; taking poisoned cell loses. |
+| 078 | Chomp | chomp | Math and deduction | complete | Choose a grid cell and consume it with all cells below/right; taking poisoned cell loses. |
 | 079 | Hackenbush | hackenbush | Math and deduction | pending | Cut legal colored graph edges and remove edges disconnected from ground; no legal move loses. |
 | 080 | Game of Fifteen | game-of-fifteen | Math and deduction | pending | Draft numbers 1-9 alternately; first to own a triple totaling 15 wins; recognize isomorphism to tic-tac-toe. |
 | 081 | Memory Pairs | memory-pairs | Cards and memory | pending | Flip two hidden cards, collect matching pairs, remember locations; score moves or multiplayer matches. |
