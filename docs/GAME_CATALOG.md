@@ -79,7 +79,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 071 | Jealous Couples Crossing | jealous-couples-crossing | Math and deduction | complete | Ferry paired travelers without leaving a participant with another partner unless their own is present; define constraints clearly. |
 | 072 | Counterfeit Coin | counterfeit-coin | Math and deduction | complete | Locate an odd-weight coin with a limited number of balance-scale comparisons; state whether heavier/lighter known. |
 | 073 | Monty Hall Simulator | monty-hall | Math and deduction | complete | Choose a door, observe valid host reveal and choose keep/switch; prediction challenge and repeated-trial comparison. |
-| 074 | Nim | nim | Math and deduction | pending | Remove any positive number from one heap; last move wins under normal-play rules, optional misere mode. |
+| 074 | Nim | nim | Math and deduction | complete | Remove any positive number from one heap; last move wins under normal-play rules, optional misere mode. |
 | 075 | Wythoff Nim | wythoff-nim | Math and deduction | pending | Remove any positive number from one of two heaps or equally from both; last move wins. |
 | 076 | Kayles | kayles | Math and deduction | pending | Knock down one pin or adjacent pair; remaining segments are independent; last move wins. |
 | 077 | Sprouts | sprouts | Math and deduction | pending | Draw noncrossing lines between dots, adding a dot per move; maximum degree three; no legal move loses. |

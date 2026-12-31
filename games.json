@@ -834,5 +834,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"074",
+    "slug":"nim",
+    "title":{"en":"Nim","he":"נים"},
+    "description":{"en":"Remove counters from one heap; the last move wins under normal-play rules.","he":"הסירו גופים מערימה אחת; המהלך האחרון מנצח לפי כללי משחק רגילים."},
+    "category":"Math and deduction",
+    "path":"games/074-nim/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player"]
   }
 ]
