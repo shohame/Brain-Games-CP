@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Hitori",rules:"Shade duplicate numbers without touching shaded cells. Keep white cells connected.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"היטורי",rules:"צללים מספרים כפולים בלי להצמיד תאים. שמרו את התאים הלבנים מחוברים.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

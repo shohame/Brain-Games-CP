@@ -6,26 +6,25 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 25
+- Completed games: 26
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 95
+- Pending games: 94
 - Current game: none
-- Next action: implement game 026 (hitori).
-- Next game after bootstrap: 026 (hitori)
-- Last test run: 2026-12-31 - game 025 validator passed, 126 unit tests passed and 52 E2E tests passed
-- Last test run: 2026-12-31 - game 024 validator passed, 121 unit tests passed and 50 E2E tests passed
+- Next action: implement game 027 (hashiwokakero).
+- Next game after bootstrap: 027 (hashiwokakero)
+- Last test run: 2026-12-31 - game 026 validator passed, 131 unit tests passed and 54 E2E tests passed
 - Optional artwork backlog: none yet (not a release blocker)
 - Unresolved blockers: GitHub Pages is not enabled/configured for GitHub Actions
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
-- ID: 025
-- Phase/steps completed: game 025 implementation, tests, registry and documentation complete
-- Files under work: none (game 025 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 026
-- Test evidence: validator passed; unit 126/126 passed; E2E 52/52 passed
-- Resume action: commit and push game 025, verify the remote, then implement Hitori.
+- ID: 026
+- Phase/steps completed: game 026 implementation, tests, registry and documentation complete
+- Files under work: none (game 026 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 027
+- Test evidence: validator passed; unit 131/131 passed; E2E 54/54 passed
+- Resume action: commit and push game 026, verify the remote, then implement Hashiwokakero.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

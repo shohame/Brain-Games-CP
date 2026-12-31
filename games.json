@@ -306,5 +306,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"026",
+    "slug":"hitori",
+    "title":{"en":"Hitori","he":"היטורי"},
+    "description":{"en":"Shade duplicate numbers without touching shaded cells.","he":"צללים מספרים כפולים בלי להצמיד תאים מוצללים."},
+    "category":"Logic grids",
+    "path":"games/026-hitori/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
