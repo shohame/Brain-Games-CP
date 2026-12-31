@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 59
+- Completed games: 60
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 81
@@ -51,8 +51,11 @@
 - Current game: none
 - Pending games: 61
 - Current game: none
-- Next action: implement game 060 (polyomino-tiling).
-- Next game after bootstrap: 060 (polyomino-tiling)
+- Pending games: 60
+- Current game: none
+- Next action: implement game 061 (code-breaking).
+- Next game after bootstrap: 061 (code-breaking)
+- Last test run: 2026-12-31 - game 060 validator passed, 275 unit tests passed and 122 E2E tests passed
 - Last test run: 2026-12-31 - game 059 validator passed, 271 unit tests passed and 120 E2E tests passed
 - Last test run: 2026-12-31 - game 058 validator passed, 267 unit tests passed and 118 E2E tests passed
 - Last test run: 2026-12-31 - game 057 validator passed, 263 unit tests passed and 116 E2E tests passed
@@ -79,12 +82,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
-- ID: 059
-- Phase/steps completed: game 059 implementation, tests, registry and documentation complete
-- Files under work: none (game 059 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 060
-- Test evidence: validator passed; unit 271/271 passed; E2E 120/120 passed
-- Resume action: commit and push game 059, verify the remote, then implement Polyomino Tiling.
+- ID: 060
+- Phase/steps completed: game 060 implementation, tests, registry and documentation complete
+- Files under work: none (game 060 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 061
+- Test evidence: validator passed; unit 275/275 passed; E2E 122/122 passed
+- Resume action: commit and push game 060, verify the remote, then implement Code Breaking.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

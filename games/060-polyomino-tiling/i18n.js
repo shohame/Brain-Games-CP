@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Polyomino Tiling",rules:"Cycle each cell to form the four target regions.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"ריצוף פוליאומינו",rules:"החליפו כל תא כדי ליצור את ארבעת אזורי המטרה.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

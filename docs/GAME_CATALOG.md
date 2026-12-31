@@ -65,7 +65,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 057 | Mirror Laser Puzzle | mirror-laser | Spatial puzzles | complete | Place or rotate mirrors so a ray reaches required targets; handle loops and barriers. |
 | 058 | Cube Net Folding | cube-net-folding | Spatial puzzles | complete | Identify or construct six-square nets that fold into a cube without overlap. |
 | 059 | Matchstick Squares | matchstick-squares | Spatial puzzles | complete | Move a specified number of virtual sticks to achieve a target number of squares or pattern. |
-| 060 | Polyomino Tiling | polyomino-tiling | Spatial puzzles | pending | Tile varied boards with polyomino sets and optional holes; differs from fixed pentomino set. |
+| 060 | Polyomino Tiling | polyomino-tiling | Spatial puzzles | complete | Tile varied boards with polyomino sets and optional holes; differs from fixed pentomino set. |
 | 061 | Code Breaking | code-breaking | Math and deduction | pending | Guess hidden symbol code and receive exact-position and wrong-position matches without double-counting. |
 | 062 | Bulls and Cows | bulls-and-cows | Math and deduction | pending | Guess secret distinct-digit number using exact matches and misplaced-digit clues. |
 | 063 | Twenty Four Game | twenty-four | Math and deduction | pending | Combine four supplied numbers with arithmetic operations to reach 24, using each once. |

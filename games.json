@@ -680,5 +680,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"060",
+    "slug":"polyomino-tiling",
+    "title":{"en":"Polyomino Tiling","he":"ריצוף פוליאומינו"},
+    "description":{"en":"Tile a fixed target with four colored regions.","he":"רצפו יעד קבוע בארבעה אזורים צבעוניים."},
+    "category":"Spatial puzzles",
+    "path":"games/060-polyomino-tiling/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
