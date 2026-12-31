@@ -207,5 +207,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"017",
+    "slug":"alquerque",
+    "title":{"en":"Alquerque","he":"אלקורקה"},
+    "description":{"en":"Move across a connected grid and capture by jumping.","he":"הזיזו על רשת מחוברת ולכדו בקפיצה."},
+    "category":"Board strategy",
+    "path":"games/017-alquerque/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
