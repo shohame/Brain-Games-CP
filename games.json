@@ -1208,5 +1208,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"108",
+    "slug":"einstein-logic",
+    "title":{"en":"Einstein Logic Puzzle","he":"חידת לוגיקה איינשטיין"},
+    "description":{"en":"Match Red, Blue and Green entities to fixed letters using clues.","he":"התאימו ארגונים אדום, כחול וירוק לאותיות קבועות בעזרת רמזים."},
+    "category":"Additional classics",
+    "path":"games/108-einstein-logic/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

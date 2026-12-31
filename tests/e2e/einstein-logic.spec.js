@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("solves logic",async({page})=>{await page.goto("/games/108-einstein-logic/");for(const s of["Red=A","Blue=B","Green=C"])await page.getByRole("button",{name:s,exact:true}).click();await expect(page.locator("#status")).toHaveText("Solved!")});

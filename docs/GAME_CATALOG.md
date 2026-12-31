@@ -113,7 +113,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 105 | Word Grid | word-grid | Additional classics | complete | Find valid adjacent-letter paths in a fixed grid with a local word bank. | Find valid adjacent-letter paths without reusing cells; local word bank and original visual style. |
 | 106 | Battleship Logic | battleship-logic | Additional classics | complete | Deduce a fixed non-touching ship layout from row/column clues. | Deduce non-touching ship positions from row/column counts and cell clues, not blind shooting. |
 | 107 | Black Box Deduction | black-box | Additional classics | complete | Infer hidden atoms from rays including reflection and absorption fixtures. | Infer hidden atom locations from rays entering/exiting grid, including reflection and absorption. |
-| 108 | Einstein Logic Puzzle | einstein-logic | Additional classics | pending | Match entities across categories using clues; generate original valid uniquely solvable instances. |
+| 108 | Einstein Logic Puzzle | einstein-logic | Additional classics | complete | Match original entities across categories using fixed uniquely valid clues. | Match entities across categories using clues; generate original valid uniquely solvable instances. |
 | 109 | Hidato | hidato | Additional classics | pending | Place consecutive numbers so successive cells touch orthogonally or diagonally. |
 | 110 | Numbrix | numbrix | Additional classics | pending | Place consecutive numbers forming a single orthogonal path through grid. |
 | 111 | Tapa | tapa | Additional classics | pending | Shade connected wall without 2x2 shaded block; clue groups specify runs of shaded neighbors. |
