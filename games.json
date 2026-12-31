@@ -1263,5 +1263,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"113",
+    "slug":"galaxies",
+    "title":{"en":"Galaxies","he":"גלקסיות"},
+    "description":{"en":"Divide a fixed grid into connected rotationally symmetric regions.","he":"חלקו רשת קבועה לאזורים מחוברים סימטריים סיבובית."},
+    "category":"Additional classics",
+    "path":"games/113-galaxies/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

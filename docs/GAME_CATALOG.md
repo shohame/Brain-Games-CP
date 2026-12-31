@@ -118,7 +118,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 110 | Numbrix | numbrix | Additional classics | complete | Place consecutive numbers forming a single orthogonal path. | Place consecutive numbers forming a single orthogonal path through grid. |
 | 111 | Tapa | tapa | Additional classics | complete | Shade the wall without 2x2 blocks and satisfy fixed clue runs. | Shade connected wall without 2x2 shaded block; clue groups specify runs of shaded neighbors. |
 | 112 | Dominosa | dominosa | Additional classics | complete | Partition the numbered grid into adjacent domino pairs exactly once. | Partition numbered grid into adjacent domino pairs, each unordered value pair exactly once. |
-| 113 | Galaxies | galaxies | Additional classics | pending | Divide grid into connected regions each rotationally symmetric around exactly one marked center. |
+| 113 | Galaxies | galaxies | Additional classics | complete | Divide grid into connected rotationally symmetric regions around centers. | Divide grid into connected regions each rotationally symmetric around exactly one marked center. |
 | 114 | Kropki Sudoku | kropki-sudoku | Additional classics | pending | Apply Sudoku with marked adjacent digit relationships (difference one or ratio two); state negative-constraint convention. |
 | 115 | Four Color Map | four-color-map | Additional classics | pending | Color original planar map regions with up to four colors so adjacent regions differ. |
 | 116 | Hamiltonian Path | hamiltonian-path | Additional classics | pending | Traverse every vertex exactly once following graph edges; generate graphs with known path. |

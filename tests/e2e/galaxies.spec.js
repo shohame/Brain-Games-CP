@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("marks region",async({page})=>{await page.goto("/games/113-galaxies/");await page.locator("#board button").nth(2).click();await expect(page.locator("#board button").nth(2)).not.toBeEmpty()});
