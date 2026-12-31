@@ -27,7 +27,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 019 | Hare and Hounds | hare-and-hounds | Board strategy | complete | Hounds advance to trap the hare, which wins by escaping past them or forcing a stalemate under stated rules. |
 | 020 | Konane | konane | Board strategy | complete | Remove starting stones then alternate orthogonal jumps over opposing stones; no legal move loses. |
 | 021 | Sudoku | sudoku | Logic grids | complete | Fill rows, columns and 3x3 boxes with 1-9 without repeats; generate or verify unique solutions. |
-| 022 | Kakuro | kakuro | Logic grids | pending | Fill runs with distinct digits 1-9 whose sums equal clues in both directions. |
+| 022 | Kakuro | kakuro | Logic grids | complete | Fill runs with distinct digits 1-9 whose sums equal clues in both directions. |
 | 023 | Arithmetic Cage Grid | arithmetic-grid | Logic grids | pending | Fill Latin-square digits so cages meet target arithmetic operations; validate unique solutions. |
 | 024 | Futoshiki | futoshiki | Logic grids | pending | Fill Latin-square numbers respecting marked less-than and greater-than relations. |
 | 025 | Nonogram | nonogram | Logic grids | pending | Shade cells so contiguous run lengths match row and column clues. |

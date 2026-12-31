@@ -262,5 +262,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"022",
+    "slug":"kakuro",
+    "title":{"en":"Kakuro","he":"קאקורו"},
+    "description":{"en":"Fill sum runs with distinct digits.","he":"מלאו רצפים בסכומים עם ספרות שונות."},
+    "category":"Logic grids",
+    "path":"games/022-kakuro/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
