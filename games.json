@@ -768,5 +768,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"068",
+    "slug":"water-jugs",
+    "title":{"en":"Water Jug Puzzle","he":"חידת קנקני מים"},
+    "description":{"en":"Pour, fill and empty two fixed-capacity jugs to measure exactly four litres.","he":"שפכו, מלאו ורוקנו שני קנקנים בקיבולת קבועה כדי למדוד בדיוק ארבעה ליטר."},
+    "category":"Math and deduction",
+    "path":"games/068-water-jugs/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
