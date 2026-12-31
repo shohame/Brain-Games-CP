@@ -449,5 +449,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"039",
+    "slug":"yajilin",
+    "title":{"en":"Yajilin","he":"Yajilin"},
+    "description":{"en":"Draw a loop while respecting arrow and shaded clues.","he":"ציירו לולאה תוך קיום רמזי חצים ותאים צלויים."},
+    "category":"Logic grids",
+    "path":"games/039-yajilin/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

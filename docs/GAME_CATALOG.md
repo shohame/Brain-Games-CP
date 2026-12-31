@@ -44,7 +44,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 036 | Shikaku | shikaku | Logic grids | complete | Partition into nonoverlapping rectangles each containing exactly one clue indicating its area. |
 | 037 | Fillomino | fillomino | Logic grids | complete | Partition grid into orthogonal regions of sizes matching clues; equal-size regions cannot share an edge. |
 | 038 | Heyawake | heyawake | Logic grids | complete | Shade according to room clues; black cells nonadjacent, white connected, and white runs cross at most one room boundary. |
-| 039 | Yajilin | yajilin | Logic grids | pending | Shade cells matching arrow counts and draw one loop through all other available cells; black cells nonadjacent. |
+| 039 | Yajilin | yajilin | Logic grids | complete | Shade cells matching arrow counts and draw one loop through all other available cells; black cells nonadjacent. |
 | 040 | Kurodoko | kurodoko | Logic grids | pending | Shade nonadjacent cells so each clue counts visible white cells including itself; white cells connected. |
 | 041 | Fifteen Puzzle | fifteen-puzzle | Spatial puzzles | pending | Slide numbered tiles on 4x4 board into order using the blank; generate only reachable states. |
 | 042 | Eight Puzzle | eight-puzzle | Spatial puzzles | pending | Solve the 3x3 sliding variant with move-optimal challenges; count related variant separately from distinct mechanics. |

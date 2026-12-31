@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Yajilin",rules:"Toggle loop cells while respecting the fixed arrow and shaded clues.",restart:"Restart",solved:"Loop solved!",home:"All games"},he:{title:"Yajilin",rules:"החליפו תאי לולאה תוך קיום רמזי החצים והצל.",restart:"התחלה מחדש",solved:"הלולאה נפתרה!",home:"כל המשחקים"}};
