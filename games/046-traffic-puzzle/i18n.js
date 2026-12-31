@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Traffic Puzzle",rules:"Slide vehicles along their axes and move the target to the right exit.",restart:"Restart",solved:"Target exited!",home:"All games"},he:{title:"פאזל תנועה",rules:"הזיזו רכבים על צירם והעבירו את הרכב המיועד ליציאה ימנית.",restart:"התחלה מחדש",solved:"הרכב יצא!",home:"כל המשחקים"}};

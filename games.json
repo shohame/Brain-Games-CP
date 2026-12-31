@@ -526,5 +526,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"046",
+    "slug":"traffic-puzzle",
+    "title":{"en":"Traffic Puzzle","he":"פאזל תנועה"},
+    "description":{"en":"Slide vehicles along their axes to open the target exit.","he":"הזיזו רכבים על צירם לפתיחת יציאת הרכב."},
+    "category":"Spatial puzzles",
+    "path":"games/046-traffic-puzzle/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

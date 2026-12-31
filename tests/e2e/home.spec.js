@@ -3,7 +3,7 @@ import { test, expect } from "@playwright/test";
 test("populated catalog homepage loads with playable game links", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { name: "Choose a brain workout" })).toBeVisible();
-  await expect(page.getByText("45 completed games", { exact: false }).first()).toBeVisible();
+  await expect(page.getByText("46 completed games", { exact: false }).first()).toBeVisible();
   await expect(page.locator('a.game-card-link[href="./games/001-tic-tac-toe/index.html"]')).toBeVisible();
   const connectFourLink = page.locator('a.game-card-link[href="./games/002-connect-four/index.html"]');
   await expect(connectFourLink).toBeVisible();
@@ -50,6 +50,7 @@ test("populated catalog homepage loads with playable game links", async ({ page 
   await expect(page.locator('a.game-card-link[href="./games/043-sokoban/index.html"]')).toBeVisible();
   await expect(page.locator('a.game-card-link[href="./games/044-tangram/index.html"]')).toBeVisible();
   await expect(page.locator('a.game-card-link[href="./games/045-pentomino-packing/index.html"]')).toBeVisible();
+  await expect(page.locator('a.game-card-link[href="./games/046-traffic-puzzle/index.html"]')).toBeVisible();
   await page.locator('a.game-card-link[href="./games/003-tower-of-hanoi/index.html"]').click();
   await expect(page).toHaveURL(/games\/003-tower-of-hanoi\/index\.html$/);
   await expect(page.getByRole("heading", { name: "Tower of Hanoi" })).toBeVisible();
