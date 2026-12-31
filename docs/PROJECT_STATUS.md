@@ -6,7 +6,8 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 62
+- Completed games: 63
+- In-progress games: 0
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 58
@@ -47,7 +48,7 @@
 - Current game: none
 - Pending games: 63
 - Current game: none
-- Pending games: 62
+- Pending games: 57
 - Current game: none
 - Pending games: 61
 - Current game: none
@@ -55,8 +56,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 063 (twenty-four)
-- Last test run: 2026-12-31 - game 062 validator passed, 285 unit tests passed and 126/126 E2E tests passed
+- Next game after bootstrap: 064 (countdown-numbers)
+- Last test run: 2026-12-31 - game 063 validator passed, 292 unit tests passed and 128/128 E2E tests passed
 - Last test run: 2026-12-31 - game 060 validator passed, 275 unit tests passed and 122 E2E tests passed
 - Last test run: 2026-12-31 - game 059 validator passed, 271 unit tests passed and 120 E2E tests passed
 - Last test run: 2026-12-31 - game 058 validator passed, 267 unit tests passed and 118 E2E tests passed
@@ -85,11 +86,11 @@
 
 ## Current work
 - ID: none
-- Phase/steps completed: game 062 implementation, tests, registry and documentation complete
-- Files under work: none (game 062 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 063
-- Test evidence: validator passed; unit 285/285 passed; E2E 126/126 passed
-- Resume action: commit and push game 062, verify the remote, then implement Twenty Four Game.
+- Phase/steps completed: game 063 implementation, tests, registry and documentation complete
+- Files under work: none (game 063 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 064
+- Test evidence: validator passed; unit 292/292 passed; E2E 128/128 passed
+- Resume action: run final gates and publish game 063.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

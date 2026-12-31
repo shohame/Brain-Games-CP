@@ -1,0 +1,10 @@
+import{createInitialState,applyAttempt}from"./rules.js";import{gameTranslations}from"./i18n.js";import{safeRead,safeWrite,SETTINGS_KEY,getGameKey}from"../../shared/js/storage.js";
+const settings=safeRead(SETTINGS_KEY,{});let language=settings.language==="he"?"he":"en",state=createInitialState();
+const t=k=>gameTranslations[language][k];
+function render(){document.querySelectorAll("[data-i18n]").forEach(n=>n.textContent=t(n.dataset.i18n));document.querySelector("#language-select").value=language;document.querySelector("#theme-select").value=settings.theme||"system";const numbers=document.querySelector("#numbers");numbers.replaceChildren();state.numbers.forEach(n=>{const el=document.createElement("span");el.textContent=n;numbers.append(el)});document.querySelector("#status").textContent=state.outcome==="win"?t("win"):state.outcome==="draw"?t("draw"):state.error?t("invalid"):"";safeWrite(getGameKey("063"),state)}
+document.querySelector("#submit").addEventListener("click",()=>{state=applyAttempt(state,document.querySelector("#expression").value);render()});
+document.querySelector("#hint").addEventListener("click",()=>{document.querySelector("#status").textContent=language==="he"?"נסו ליצור תחילה 8 מתוך 3 ו-3 ואחר כך חלקו ב...":"Try making 8 from 3 and 3, then divide..."});
+document.querySelector("#restart").addEventListener("click",()=>{state=createInitialState();document.querySelector("#expression").value="";render()});
+document.querySelector("#language-select").addEventListener("change",e=>{language=e.target.value;settings.language=language;safeWrite(SETTINGS_KEY,settings);document.documentElement.lang=language;document.documentElement.dir=language==="he"?"rtl":"ltr";render()});
+document.querySelector("#theme-select").addEventListener("change",e=>{settings.theme=e.target.value;safeWrite(SETTINGS_KEY,settings);document.documentElement.dataset.theme=settings.theme==="system"?"light":settings.theme});
+document.documentElement.lang=language;document.documentElement.dir=language==="he"?"rtl":"ltr";render();

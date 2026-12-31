@@ -68,7 +68,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 060 | Polyomino Tiling | polyomino-tiling | Spatial puzzles | complete | Tile varied boards with polyomino sets and optional holes; differs from fixed pentomino set. |
 | 061 | Code Breaking | code-breaking | Math and deduction | complete | Guess hidden symbol code and receive exact-position and wrong-position matches without double-counting. |
 | 062 | Bulls and Cows | bulls-and-cows | Math and deduction | complete | Guess secret distinct-digit number using exact matches and misplaced-digit clues. |
-| 063 | Twenty Four Game | twenty-four | Math and deduction | pending | Combine four supplied numbers with arithmetic operations to reach 24, using each once. |
+| 063 | Twenty Four Game | twenty-four | Math and deduction | complete | Combine four supplied numbers with arithmetic operations to reach 24, using each once. |
 | 064 | Target Numbers | countdown-numbers | Math and deduction | pending | Use subset of given numbers and permitted integer arithmetic to hit or approach a target. |
 | 065 | Cryptarithm | cryptarithm | Math and deduction | pending | Assign distinct digits to letters in an arithmetic equation; disallow leading zero. |
 | 066 | Magic Square | magic-square | Math and deduction | pending | Place distinct numbers so rows, columns and both main diagonals have equal sum. |

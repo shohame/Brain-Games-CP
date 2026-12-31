@@ -713,5 +713,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"063",
+    "slug":"twenty-four",
+    "title":{"en":"Twenty Four Game","he":"משחק עשרים וארבע"},
+    "description":{"en":"Combine four supplied numbers with arithmetic operations to reach exactly 24.","he":"חברו ארבעה מספרים בפעולות חשבון כדי להגיע בדיוק ל-24."},
+    "category":"Math and deduction",
+    "path":"games/063-twenty-four/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
