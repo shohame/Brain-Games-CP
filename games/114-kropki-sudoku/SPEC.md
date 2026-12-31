@@ -1,0 +1,2 @@
+# Kropki Sudoku
+- Status: complete

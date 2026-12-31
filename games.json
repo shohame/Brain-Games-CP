@@ -1274,5 +1274,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"114",
+    "slug":"kropki-sudoku",
+    "title":{"en":"Kropki Sudoku","he":"קופקי סודוקו"},
+    "description":{"en":"Apply 3x3 Sudoku relationships with a fixed positive/negative convention.","he":"החל סודוקו 3x3 עם קשרים קבועים חיוביים ושליליים."},
+    "category":"Additional classics",
+    "path":"games/114-kropki-sudoku/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
