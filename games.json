@@ -856,5 +856,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player"]
+  },
+  {
+    "id":"076",
+    "slug":"kayles",
+    "title":{"en":"Kayles","he":"קאילס"},
+    "description":{"en":"Knock down one pin or one adjacent pair; the last move wins.","he":"הפילו יתד אחת או זוג יתדות סמוכות; המהלך האחרון מנצח."},
+    "category":"Math and deduction",
+    "path":"games/076-kayles/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player"]
   }
 ]

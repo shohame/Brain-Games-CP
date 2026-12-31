@@ -81,7 +81,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 073 | Monty Hall Simulator | monty-hall | Math and deduction | complete | Choose a door, observe valid host reveal and choose keep/switch; prediction challenge and repeated-trial comparison. |
 | 074 | Nim | nim | Math and deduction | complete | Remove any positive number from one heap; last move wins under normal-play rules, optional misere mode. |
 | 075 | Wythoff Nim | wythoff-nim | Math and deduction | complete | Remove any positive number from one of two heaps or equally from both; last move wins. |
-| 076 | Kayles | kayles | Math and deduction | pending | Knock down one pin or adjacent pair; remaining segments are independent; last move wins. |
+| 076 | Kayles | kayles | Math and deduction | complete | Knock down one pin or adjacent pair; remaining segments are independent; last move wins. |
 | 077 | Sprouts | sprouts | Math and deduction | pending | Draw noncrossing lines between dots, adding a dot per move; maximum degree three; no legal move loses. |
 | 078 | Chomp | chomp | Math and deduction | pending | Choose a grid cell and consume it with all cells above/right; taking poisoned cell loses. |
 | 079 | Hackenbush | hackenbush | Math and deduction | pending | Cut legal colored graph edges and remove edges disconnected from ground; no legal move loses. |
