@@ -66,5 +66,22 @@
     "status": "complete",
     "difficulty": [],
     "modes": ["solo"]
+  },
+  {
+    "id": "005",
+    "slug": "checkers",
+    "title": {
+      "en": "Checkers",
+      "he": "דמקה"
+    },
+    "description": {
+      "en": "Move diagonally, capture by jumping and promote men to kings.",
+      "he": "הזיזו באלכסון, לכדו בקפיצה וקדמו חיילים למלכים."
+    },
+    "category": "Board strategy",
+    "path": "games/005-checkers/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]

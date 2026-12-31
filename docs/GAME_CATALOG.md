@@ -10,7 +10,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 002 | Four in a Row | connect-four | Board strategy | complete | Drop discs into a 7x6 grid under gravity; first to align four wins. |
 | 003 | Tower of Hanoi | tower-of-hanoi | Board strategy | complete | Move disks between three pegs, one at a time, never placing a larger disk on a smaller one. |
 | 004 | Wolf Sheep and Carrot | river-crossing | Board strategy | complete | Ferry wolf, sheep and carrot with a farmer and one-item boat without leaving a dangerous pair alone. |
-| 005 | Checkers | checkers | Board strategy | pending | Move diagonally, capture by jumping and promote to kings; document the chosen draughts variant. |
+| 005 | Checkers | checkers | Board strategy | complete | Move diagonally, capture by jumping and promote to kings; document the chosen draughts variant. |
 | 006 | Chess | chess | Board strategy | pending | Standard chess: legal movement, checkmate/draw, promotion, castling and en passant; legal moves verified. |
 | 007 | Reversi | reversi | Board strategy | pending | Place discs to flank opponent lines, flip captured discs, pass if no legal moves; majority wins. |
 | 008 | Gomoku | gomoku | Board strategy | pending | Alternate stones on a grid; first to make a line of five wins under documented variant rules. |
