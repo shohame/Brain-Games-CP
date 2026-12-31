@@ -867,5 +867,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player"]
+  },
+  {
+    "id":"077",
+    "slug":"sprouts",
+    "title":{"en":"Sprouts","he":"נבטים"},
+    "description":{"en":"Draw noncrossing lines between dots while respecting degree limits.","he":"סרטטו קווים בין נקודות מבלי לעבור על מגבלת הדרגה."},
+    "category":"Math and deduction",
+    "path":"games/077-sprouts/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player"]
   }
 ]
