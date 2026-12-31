@@ -1,0 +1,1 @@
+.game-main{text-align:center;padding-bottom:3rem}.waste,.tableau{display:flex;justify-content:center;gap:.5rem;margin:1.25rem}.waste span,.tableau button{width:64px;height:84px;border:2px solid var(--color-border);border-radius:10px;font-weight:900}.status{min-height:2rem;font-weight:800}

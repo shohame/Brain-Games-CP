@@ -93,7 +93,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 085 | FreeCell | freecell | Cards and memory | complete | Build suit foundations using tableau alternating sequences and free cells; move capacity enforced. |
 | 086 | Spider Solitaire | spider | Cards and memory | complete | Build descending rank sequences in tableau; remove completed same-suit runs. |
 | 087 | Pyramid Solitaire | pyramid-solitaire | Cards and memory | complete | Remove exposed card pairs summing to 13 (king alone); clear pyramid under stated draw rules. |
-| 088 | Golf Solitaire | golf-solitaire | Cards and memory | pending | Clear tableau by playing exposed cards adjacent in rank to waste; document ace/king wrapping. |
+| 088 | Golf Solitaire | golf-solitaire | Cards and memory | complete | Clear tableau by playing exposed cards adjacent in rank to waste; document ace/king wrapping. |
 | 089 | TriPeaks Solitaire | tripeaks-solitaire | Cards and memory | pending | Clear exposed cards on three peaks using rank-adjacent moves and stock. |
 | 090 | Accordion Solitaire | accordion-solitaire | Cards and memory | pending | Compress row of cards by matching rank/suit to allowed prior cards; minimize remaining piles. |
 | 091 | Clock Solitaire | clock-solitaire | Cards and memory | pending | Distribute/reveal cards by rank into clock piles before the final king; present outcome rules honestly. |

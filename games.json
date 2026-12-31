@@ -988,5 +988,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"088",
+    "slug":"golf-solitaire",
+    "title":{"en":"Golf Solitaire","he":"גולף סוליטר"},
+    "description":{"en":"Clear exposed tableau cards adjacent in rank to the waste pile.","he":"נקו קלפי שולחן חשופים שכנים בדירוג לערימת הפסולת."},
+    "category":"Cards and memory",
+    "path":"games/088-golf-solitaire/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

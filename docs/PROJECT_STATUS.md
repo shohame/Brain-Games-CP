@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 87
+- Completed games: 88
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 37
@@ -55,7 +55,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 088 (golf-solitaire)
+- Next game after bootstrap: 089 (tripeaks-solitaire)
+- Last test run: 2026-12-31 - game 088 validator passed, 427 unit tests passed and 178/178 E2E tests passed
 - Last test run: 2026-12-31 - game 087 validator passed, 424 unit tests passed and 176/176 E2E tests passed
 - Last test run: 2026-12-31 - game 086 validator passed, 420 unit tests passed and 174/174 E2E tests passed
 - Last test run: 2026-12-31 - game 085 validator passed, 417 unit tests passed and 172/172 E2E tests passed
@@ -101,6 +102,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
+- ID: none
+- Phase/steps completed: game 088 implementation, tests, registry and documentation complete
+- Files under work: none (game 088 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 089
+- Test evidence: validator passed; unit 427/427 passed; E2E 178/178 passed
+- Resume action: commit and push game 088, verify the remote, then implement TriPeaks Solitaire.
 - ID: none
 - Phase/steps completed: game 087 implementation, tests, registry and documentation complete
 - Files under work: none (game 087 milestone ready to commit)
