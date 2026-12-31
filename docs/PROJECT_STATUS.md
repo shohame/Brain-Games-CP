@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 83
+- Completed games: 84
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 37
@@ -55,7 +55,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 084 (klondike)
+- Next game after bootstrap: 085 (freecell)
+- Last test run: 2026-12-31 - game 084 validator passed, 413 unit tests passed and 170/170 E2E tests passed
 - Last test run: 2026-12-31 - game 083 validator passed, 409 unit tests passed and 168/168 E2E tests passed
 - Last test run: 2026-12-31 - game 082 validator passed, 403 unit tests passed and 166/166 E2E tests passed
 - Last test run: 2026-12-31 - game 081 validator passed, 398 unit tests passed and 164/164 E2E tests passed
@@ -97,6 +98,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
+- ID: none
+- Phase/steps completed: game 084 implementation, tests, registry and documentation complete
+- Files under work: none (game 084 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 085
+- Test evidence: validator passed; unit 413/413 passed; E2E 170/170 passed
+- Resume action: commit and push game 084, verify the remote, then implement FreeCell.
 - ID: none
 - Phase/steps completed: game 083 implementation, tests, registry and documentation complete
 - Files under work: none (game 083 milestone ready to commit)
