@@ -702,5 +702,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"062",
+    "slug":"bulls-and-cows",
+    "title":{"en":"Bulls and Cows","he":"שוורים ופרות"},
+    "description":{"en":"Guess a secret four-digit number with distinct digits using exact and misplaced clues.","he":"נחשו מספר סודי בן ארבע ספרות שונות בעזרת רמזים מדויקים ומקומות שגויים."},
+    "category":"Math and deduction",
+    "path":"games/062-bulls-and-cows/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
