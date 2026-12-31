@@ -6,12 +6,13 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 71
+- Completed games: 72
+- In-progress games: 0
 - In-progress games: 0
 - In-progress games: 0
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 49
+- Pending games: 48
 - Current game: none
 - Pending games: 80
 - Current game: none
@@ -57,7 +58,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 072 (counterfeit-coin)
+- Next game after bootstrap: 073 (monty-hall)
+- Last test run: 2026-12-31 - game 072 validator passed, 349 unit tests passed and 146/146 E2E tests passed
 - Last test run: 2026-12-31 - game 071 validator passed, 343 unit tests passed and 144/144 E2E tests passed
 - Last test run: 2026-12-31 - game 070 validator passed, 336 unit tests passed and 142/142 E2E tests passed
 - Last test run: 2026-12-31 - game 060 validator passed, 275 unit tests passed and 122 E2E tests passed
@@ -88,11 +90,11 @@
 
 ## Current work
 - ID: none
-- Phase/steps completed: game 071 implementation, tests, registry and documentation complete
-- Files under work: none (game 071 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 072
-- Test evidence: validator passed; unit 343/343 passed; E2E 144/144 passed
-- Resume action: commit and push game 071, verify the remote, then implement Counterfeit Coin.
+- Phase/steps completed: game 072 implementation, tests, registry and documentation complete
+- Files under work: none (game 072 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 073
+- Test evidence: validator passed; unit 349/349 passed; E2E 146/146 passed
+- Resume action: commit and push game 072, verify the remote, then implement Monty Hall Simulator.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

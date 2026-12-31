@@ -812,5 +812,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"072",
+    "slug":"counterfeit-coin",
+    "title":{"en":"Counterfeit Coin","he":"מטבע מזויף"},
+    "description":{"en":"Locate an odd-weight coin with a limited number of balance-scale comparisons.","he":"אתרו מטבע שונה במשקל באמצעות מספר מוגבל של השוואות מאזניים."},
+    "category":"Math and deduction",
+    "path":"games/072-counterfeit-coin/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
