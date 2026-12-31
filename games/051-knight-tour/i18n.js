@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Knight Tour",rules:"Move the knight to an unvisited square in knight jumps. Visit all 64 squares.",restart:"Restart",solved:"Tour complete!",home:"All games"},he:{title:"סיור פרש",rules:"הזיזו את הפרש למשבצת שלא ביקרתם בה בקפיצת פרש. סיירו בכל 64 המשבצות.",restart:"התחלה מחדש",solved:"הסיור הושלם!",home:"כל המשחקים"}};

@@ -581,5 +581,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"051",
+    "slug":"knight-tour",
+    "title":{"en":"Knight Tour","he":"סיור פרש"},
+    "description":{"en":"Visit every square exactly once with knight moves.","he":"בקרו בכל משבצת בדיוק פעם אחת בקפיצות פרש."},
+    "category":"Spatial puzzles",
+    "path":"games/051-knight-tour/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
