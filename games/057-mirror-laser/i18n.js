@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Mirror Laser",rules:"Rotate mirrors until the laser reaches the target.",restart:"Restart",solved:"Target reached!",home:"All games"},he:{title:"לייזר מראות",rules:"סובבו מראות עד שהלייזר מגיע למטרה.",restart:"התחלה מחדש",solved:"המטרה נגעה!",home:"כל המשחקים"}};

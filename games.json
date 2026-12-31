@@ -647,5 +647,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"057",
+    "slug":"mirror-laser",
+    "title":{"en":"Mirror Laser","he":"לייזר מראות"},
+    "description":{"en":"Rotate mirrors to reach the target.","he":"סובבו מראות כדי להגיע למטרה."},
+    "category":"Spatial puzzles",
+    "path":"games/057-mirror-laser/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
