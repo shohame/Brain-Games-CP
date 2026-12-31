@@ -1054,5 +1054,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"094",
+    "slug":"visual-pattern-recall",
+    "title":{"en":"Visual Pattern Recall","he":"זיכרון תבנית חזותית"},
+    "description":{"en":"Memorize a highlighted grid pattern and reproduce it exactly.","he":"שיננו תבנית רשת מודגשת וחזרו עליה בדיוק."},
+    "category":"Cards and memory",
+    "path":"games/094-visual-pattern-recall/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

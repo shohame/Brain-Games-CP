@@ -99,7 +99,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 091 | Clock Solitaire | clock-solitaire | Cards and memory | complete | Distribute/reveal cards by rank into clock piles before the final king; present outcome rules honestly. |
 | 092 | Mahjong Solitaire | mahjong-solitaire | Cards and memory | complete | Remove identical exposed free tiles from a solvable fixed layout. |
 | 093 | Concentration Numbers | number-memory | Cards and memory | complete | View numbered positions briefly then select in ascending or specified order; adapt difficulty. | View numbered positions briefly then select in ascending or specified order; adapt difficulty. |
-| 094 | Visual Pattern Recall | visual-pattern-recall | Cards and memory | pending | Memorize highlighted grid pattern, reproduce after hiding; grade exactness and avoid color-only cues. |
+| 094 | Visual Pattern Recall | visual-pattern-recall | Cards and memory | complete | Memorize highlighted grid pattern and reproduce exact locations. | Memorize highlighted grid pattern, reproduce after hiding; grade exactness and avoid color-only cues. |
 | 095 | Sequence Reconstruction | sequence-reconstruction | Cards and memory | pending | Reorder shuffled symbols from a briefly presented sequence or logical ordering clues. |
 | 096 | Word Ladder | word-ladder | Cards and memory | pending | Change one letter per step to reach target through valid same-length words; use licensed/local bilingual word sets. |
 | 097 | Anagrams | anagrams | Cards and memory | pending | Rearrange letters into valid target words from an original or licensed word bank. |

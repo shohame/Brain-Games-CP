@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("reproduces pattern",async({page})=>{await page.goto("/games/094-visual-pattern-recall/");for(const i of[0,2,4,6,8])await page.locator(".grid button").nth(i).click();await expect(page.locator("#status")).toHaveText("Pattern matched!")});
