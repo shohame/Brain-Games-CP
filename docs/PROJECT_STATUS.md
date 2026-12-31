@@ -6,30 +6,25 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 15
+- Completed games: 16
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 105
+- Pending games: 104
 - Current game: none
-- Next action: implement game 016 (fanorona).
-- Next game after bootstrap: 016 (fanorona)
-- Last test run: 2026-12-31 - game 015 validator passed, 76 unit tests passed and 32 E2E tests passed
-- Last test run: 2026-12-31 - game 014 validator passed, 71 unit tests passed and 30 E2E tests passed
-- Last test run: 2026-12-31 - game 013 validator passed, 66 unit tests passed and 28 E2E tests passed
-- Next game after bootstrap: 013 (maze-race)
-- Last test run: 2026-12-31 - game 012 validator passed, 61 unit tests passed and 26 E2E tests passed
-- Last test run: 2026-12-31 - game 011 validator passed, 56 unit tests passed and 24 E2E tests passed
+- Next action: implement game 017 (alquerque).
+- Next game after bootstrap: 017 (alquerque)
+- Last test run: 2026-12-31 - game 016 validator passed, 81 unit tests passed and 34 E2E tests passed
 - Optional artwork backlog: none yet (not a release blocker)
 - Unresolved blockers: GitHub Pages is not enabled/configured for GitHub Actions
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
-- ID: 015
-- Phase/steps completed: game 015 implementation, tests, registry and documentation complete
-- Files under work: none (game 015 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 016
-- Test evidence: validator passed; unit 76/76 passed; E2E 32/32 passed
-- Resume action: commit and push game 015, verify the remote, then implement Fanorona.
+- ID: 016
+- Phase/steps completed: game 016 implementation, tests, registry and documentation complete
+- Files under work: none (game 016 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 017
+- Test evidence: validator passed; unit 81/81 passed; E2E 34/34 passed
+- Resume action: commit and push game 016, verify the remote, then implement Alquerque.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

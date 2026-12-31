@@ -21,7 +21,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 013 | Maze Race | maze-race | Board strategy | complete | Race pawns across a board while placing walls that preserve a path for both players. |
 | 014 | Oware | oware | Board strategy | complete | Sow seeds around pits and capture under the selected traditional Oware rules, including starvation rules. |
 | 015 | Kalah | kalah | Board strategy | complete | Sow seeds into pits and own store; extra turns and opposite-pit captures; most seeds wins. |
-| 016 | Fanorona | fanorona | Board strategy | pending | Move pieces on connected grid; capture by approach or withdrawal; document capture chain constraints. |
+| 016 | Fanorona | fanorona | Board strategy | complete | Move pieces on connected grid; capture by approach or withdrawal; document capture chain constraints. |
 | 017 | Alquerque | alquerque | Board strategy | pending | Move along connected grid and capture opposing stones by jumping. |
 | 018 | Fox and Geese | fox-and-geese | Board strategy | pending | Asymmetric game: herding geese immobilize the fox; the fox jumps to reduce the flock. |
 | 019 | Hare and Hounds | hare-and-hounds | Board strategy | pending | Hounds advance to trap the hare, which wins by escaping past them or forcing a stalemate under stated rules. |

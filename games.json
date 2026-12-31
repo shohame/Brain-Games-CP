@@ -196,5 +196,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"016",
+    "slug":"fanorona",
+    "title":{"en":"Fanorona","he":"פאנורונה"},
+    "description":{"en":"Move and capture pieces by approach or withdrawal.","he":"הזיזו ולכדו אבנים בהתקדמות או נסיגה."},
+    "category":"Board strategy",
+    "path":"games/016-fanorona/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
