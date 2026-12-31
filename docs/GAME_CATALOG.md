@@ -42,7 +42,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 034 | Star Battle | star-battle | Logic grids | complete | Place fixed-count stars in rows, columns and regions; stars cannot touch including diagonally. |
 | 035 | Masyu | masyu | Logic grids | complete | Draw a single loop that turns at black circles and goes straight through white circles with prescribed adjacent turns. |
 | 036 | Shikaku | shikaku | Logic grids | complete | Partition into nonoverlapping rectangles each containing exactly one clue indicating its area. |
-| 037 | Fillomino | fillomino | Logic grids | pending | Partition grid into orthogonal regions of sizes matching clues; equal-size regions cannot share an edge. |
+| 037 | Fillomino | fillomino | Logic grids | complete | Partition grid into orthogonal regions of sizes matching clues; equal-size regions cannot share an edge. |
 | 038 | Heyawake | heyawake | Logic grids | pending | Shade according to room clues; black cells nonadjacent, white connected, and white runs cross at most one room boundary. |
 | 039 | Yajilin | yajilin | Logic grids | pending | Shade cells matching arrow counts and draw one loop through all other available cells; black cells nonadjacent. |
 | 040 | Kurodoko | kurodoko | Logic grids | pending | Shade nonadjacent cells so each clue counts visible white cells including itself; white cells connected. |

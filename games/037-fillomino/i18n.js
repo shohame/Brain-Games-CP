@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Fillomino",rules:"Cycle each cell to form matching orthogonal clue regions.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"פילומינו",rules:"החליפו ערכי תאים כדי ליצור אזורים גומלוניים לפי הרמזים.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};
