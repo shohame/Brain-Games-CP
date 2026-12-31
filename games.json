@@ -537,5 +537,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"047",
+    "slug":"klotski",
+    "title":{"en":"Klotski","he":"Klotski"},
+    "description":{"en":"Move the large block to the top-center goal.","he":"הזיזו את הבלוק הגדול למטרה העליונה המרכזית."},
+    "category":"Spatial puzzles",
+    "path":"games/047-klotski/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

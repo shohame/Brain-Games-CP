@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Klotski",rules:"Move the large block to the top-center goal.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"Klotski",rules:"הזיזו את הבלוק הגדול למטרה העליונה המרכזית.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

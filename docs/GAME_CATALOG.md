@@ -52,7 +52,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 044 | Tangram | tangram | Spatial puzzles | complete | Manipulate seven geometric pieces to fill target silhouettes without overlaps; original targets. |
 | 045 | Pentomino Packing | pentomino-packing | Spatial puzzles | complete | Rotate/reflect five-cell shapes to tile target region exactly with no overlap. |
 | 046 | Traffic Sliding Puzzle | traffic-puzzle | Spatial puzzles | complete | Slide vehicles along their axes to open an exit for the target vehicle; create original solvable layouts. |
-| 047 | Klotski | klotski | Spatial puzzles | pending | Slide mixed-size blocks through free space until a specified large block reaches its goal. |
+| 047 | Klotski | klotski | Spatial puzzles | complete | Slide mixed-size blocks through free space until a specified large block reaches its goal. |
 | 048 | Unblock Sliding Blocks | sliding-blocks | Spatial puzzles | pending | Move blocks of assorted orientations or shapes into target configurations; different objective from a single traffic exit. |
 | 049 | Peg Solitaire | peg-solitaire | Spatial puzzles | pending | Jump a peg over an adjacent peg into empty hole and remove jumped peg; aim for one remaining. |
 | 050 | Chinese Checkers | chinese-checkers | Spatial puzzles | pending | Move or chain jumps on a star board toward opposite home triangle under documented multiplayer rules. |
