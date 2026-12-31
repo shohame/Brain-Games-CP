@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("selects pairs",async({page})=>{await page.goto("/games/112-dominosa/");for(let i=0;i<6;i++)await page.locator("#pairs button").nth(i).click();await expect(page.locator("#status")).toHaveText("All pairs selected!")});

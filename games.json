@@ -1252,5 +1252,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"112",
+    "slug":"dominosa",
+    "title":{"en":"Dominosa","he":"דומינוסה"},
+    "description":{"en":"Partition a numbered grid into a fixed set of domino pairs.","he":"חלקו רשת ממוספרת לזוגות דומינו קבועים."},
+    "category":"Additional classics",
+    "path":"games/112-dominosa/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
