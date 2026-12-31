@@ -889,5 +889,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player"]
+  },
+  {
+    "id":"079",
+    "slug":"hackenbush",
+    "title":{"en":"Hackenbush","he":"האקןבוש"},
+    "description":{"en":"Cut colored graph edges and remove edges disconnected from the ground.","he":"חתכו קשתות גרף צבעוניות והסירו קשתות המנותקות מהקרקע."},
+    "category":"Math and deduction",
+    "path":"games/079-hackenbush/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player"]
   }
 ]
