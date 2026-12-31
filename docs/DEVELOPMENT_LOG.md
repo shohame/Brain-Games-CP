@@ -122,6 +122,7 @@ Append one entry per completed milestone or explicit WIP checkpoint. The actual 
 | 2026-12-31 | Game 112 | Added and published Dominosa with six fixed domino pairs | Targeted browser check passed | Commit and push game 112, then implement game 113 |
 | 2026-12-31 | Game 113 | Added and published Galaxies with a fixed symmetric region | Targeted browser check passed | Commit and push game 113, then implement game 114 |
 | 2026-12-31 | Game 114 | Added and published Kropki Sudoku with fixed adjacent relationships | Targeted browser check passed | Commit and push game 114, then implement game 115 |
+| 2026-12-31 | Game 115 | Added and published Four Color Map with fixed neighboring regions | Targeted browser check passed | Commit and push game 115, then implement game 116 |
 | 2026-12-31 | Game 093 | Added and published Concentration Numbers with a fixed reproducible sequence | Completion gates pending final batch verification | Commit and push game 093, then implement game 094 |
 | 2026-12-31 | Game 092 | Added and published Mahjong Solitaire with matching exposed tiles | Completion gates pending final run | Commit and push game 092, then implement game 093 |
 | 2026-12-31 | Game 091 | Added and published Clock Solitaire with twelve fixed clock positions | Completion gates pending final run | Commit and push game 091, then implement game 092 |

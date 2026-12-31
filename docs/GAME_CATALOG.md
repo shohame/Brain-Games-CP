@@ -120,7 +120,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 112 | Dominosa | dominosa | Additional classics | complete | Partition the numbered grid into adjacent domino pairs exactly once. | Partition numbered grid into adjacent domino pairs, each unordered value pair exactly once. |
 | 113 | Galaxies | galaxies | Additional classics | complete | Divide grid into connected rotationally symmetric regions around centers. | Divide grid into connected regions each rotationally symmetric around exactly one marked center. |
 | 114 | Kropki Sudoku | kropki-sudoku | Additional classics | complete | Apply Sudoku with fixed difference-one and ratio-two relationships. | Apply Sudoku with marked adjacent digit relationships (difference one or ratio two); state negative-constraint convention. |
-| 115 | Four Color Map | four-color-map | Additional classics | pending | Color original planar map regions with up to four colors so adjacent regions differ. |
+| 115 | Four Color Map | four-color-map | Additional classics | complete | Color adjacent regions so no neighboring regions share a color. | Color original planar map regions with up to four colors so adjacent regions differ. |
 | 116 | Hamiltonian Path | hamiltonian-path | Additional classics | pending | Traverse every vertex exactly once following graph edges; generate graphs with known path. |
 | 117 | Euler Trail | euler-trail | Additional classics | pending | Traverse every edge exactly once; vertices may repeat; ensure graph supports requested trail/circuit. |
 | 118 | Sliding Coin Swap | sliding-coin-swap | Additional classics | pending | Move labeled coins through empty neighboring positions under stated rules to reach swapped arrangement. |

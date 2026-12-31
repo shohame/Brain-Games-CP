@@ -1285,5 +1285,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"115",
+    "slug":"four-color-map",
+    "title":{"en":"Four Color Map","he":"מפת ארבעה צבעים"},
+    "description":{"en":"Color adjacent regions in an original map with no equal neighbors.","he":"צבעו אזורים סמוכים במפה מקורית ללא אזורים שכנים באותו צבע."},
+    "category":"Additional classics",
+    "path":"games/115-four-color-map/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
