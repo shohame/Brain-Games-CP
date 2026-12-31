@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Fifteen Puzzle",rules:"Slide tiles adjacent to the blank into their numbered positions.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"חידת החמישה עשר",rules:"הזיזו אריחים סמוכים לחסר למיקומם המספור.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

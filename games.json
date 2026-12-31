@@ -471,5 +471,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"041",
+    "slug":"fifteen-puzzle",
+    "title":{"en":"Fifteen Puzzle","he":"חידת החמישה עשר"},
+    "description":{"en":"Slide numbered tiles into order using the blank.","he":"הזיזו אריחים ממוספרים בסדר באמצעות החסר."},
+    "category":"Spatial puzzles",
+    "path":"games/041-fifteen-puzzle/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
