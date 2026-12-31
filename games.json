@@ -130,5 +130,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"010",
+    "slug":"three-mens-morris",
+    "title":{"en":"Three Men's Morris","he":"שלושה גברים"},
+    "description":{"en":"Place three stones and align three in a row.","he":"הניחו שלושה אבנים וצרו רצף של שלושה."},
+    "category":"Board strategy",
+    "path":"games/010-three-mens-morris/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]

@@ -15,7 +15,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 007 | Reversi | reversi | Board strategy | complete | Place discs to flank opponent lines, flip captured discs, pass if no legal moves; majority wins. |
 | 008 | Gomoku | gomoku | Board strategy | complete | Alternate stones on a grid; first to make a line of five wins under documented variant rules. |
 | 009 | Nine Men's Morris | nine-mens-morris | Board strategy | complete | Place and move stones to form mills; remove opposing stones and defeat opponent by immobilization or reduction. |
-| 010 | Three Mens Morris | three-mens-morris | Board strategy | pending | Place three stones each, then move along board connections to form a line; prevent endless repetition. |
+| 010 | Three Men's Morris | three-mens-morris | Board strategy | complete | Place three stones each, then move along board connections to form a line; prevent endless repetition. |
 | 011 | Hex | hex | Board strategy | pending | Place colored stones on a hex grid; connect opposite sides assigned to each player. |
 | 012 | Dots and Boxes | dots-and-boxes | Board strategy | pending | Draw one edge per turn; close a box to score and take another turn; most boxes wins. |
 | 013 | Maze Race | maze-race | Board strategy | pending | Race pawns across a board while placing walls that preserve a path for both players. |
