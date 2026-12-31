@@ -55,7 +55,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 047 | Klotski | klotski | Spatial puzzles | complete | Slide mixed-size blocks through free space until a specified large block reaches its goal. |
 | 048 | Unblock Sliding Blocks | sliding-blocks | Spatial puzzles | complete | Move blocks of assorted orientations or shapes into target configurations; different objective from a single traffic exit. |
 | 049 | Peg Solitaire | peg-solitaire | Spatial puzzles | complete | Jump a peg over an adjacent peg into empty hole and remove jumped peg; aim for one remaining. |
-| 050 | Chinese Checkers | chinese-checkers | Spatial puzzles | pending | Move or chain jumps on a star board toward opposite home triangle under documented multiplayer rules. |
+| 050 | Chinese Checkers | chinese-checkers | Spatial puzzles | complete | Move or chain jumps on a star board toward opposite home triangle under documented multiplayer rules. |
 | 051 | Knight Tour | knight-tour | Spatial puzzles | pending | Visit every square exactly once with chess-knight moves; offer open or closed tour where solvable. |
 | 052 | Eight Queens | eight-queens | Spatial puzzles | pending | Place eight queens on chessboard so no pair attacks along row, column or diagonal. |
 | 053 | Lights Out | lights-out | Spatial puzzles | pending | Toggle cell and selected neighbors to turn all lights off; generate reachable states. |

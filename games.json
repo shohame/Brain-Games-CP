@@ -570,5 +570,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"050",
+    "slug":"chinese-checkers",
+    "title":{"en":"Chinese Checkers","he":"דמקה סינית"},
+    "description":{"en":"Move or jump pieces toward the opposite side.","he":"הזיזו או קפצו אבנים לעבר הצד הנגדי."},
+    "category":"Spatial puzzles",
+    "path":"games/050-chinese-checkers/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
