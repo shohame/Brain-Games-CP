@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 57
+- Completed games: 58
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 81
@@ -47,8 +47,11 @@
 - Current game: none
 - Pending games: 63
 - Current game: none
-- Next action: implement game 058 (cube-net-folding).
-- Next game after bootstrap: 058 (cube-net-folding)
+- Pending games: 62
+- Current game: none
+- Next action: implement game 059 (matchstick-squares).
+- Next game after bootstrap: 059 (matchstick-squares)
+- Last test run: 2026-12-31 - game 058 validator passed, 267 unit tests passed and 118 E2E tests passed
 - Last test run: 2026-12-31 - game 057 validator passed, 263 unit tests passed and 116 E2E tests passed
 - Last test run: 2026-12-31 - game 056 validator passed, 259 unit tests passed and 114 E2E tests passed
 - Last test run: 2026-12-31 - game 055 validator passed, 255 unit tests passed and 112 E2E tests passed
@@ -73,12 +76,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
-- ID: 057
-- Phase/steps completed: game 057 implementation, tests, registry and documentation complete
-- Files under work: none (game 057 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 058
-- Test evidence: validator passed; unit 263/263 passed; E2E 116/116 passed
-- Resume action: commit and push game 057, verify the remote, then implement Cube Net Folding.
+- ID: 058
+- Phase/steps completed: game 058 implementation, tests, registry and documentation complete
+- Files under work: none (game 058 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 059
+- Test evidence: validator passed; unit 267/267 passed; E2E 118/118 passed
+- Resume action: commit and push game 058, verify the remote, then implement Matchstick Squares.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

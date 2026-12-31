@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Cube Net Folding",rules:"Toggle faces to complete the six-face cube net.",restart:"Restart",solved:"Cube net complete!",home:"All games"},he:{title:"קיפולי רשת קובייה",rules:"החליפו פנים להשלים רשת קובייה של שש פנים.",restart:"התחלה מחדש",solved:"רשת הקובייה הושלמה!",home:"כל המשחקים"}};

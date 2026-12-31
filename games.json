@@ -658,5 +658,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"058",
+    "slug":"cube-net-folding",
+    "title":{"en":"Cube Net Folding","he":"קיפולי רשת קובייה"},
+    "description":{"en":"Complete a fixed six-face cube net.","he":"השלימו רשת קובייה של שש פנים."},
+    "category":"Spatial puzzles",
+    "path":"games/058-cube-net-folding/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
