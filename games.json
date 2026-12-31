@@ -845,5 +845,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player"]
+  },
+  {
+    "id":"075",
+    "slug":"wythoff-nim",
+    "title":{"en":"Wythoff Nim","he":"נים של וויטוף"},
+    "description":{"en":"Remove from one heap or equally from both; the last move wins.","he":"הסירו מערימה אחת או בכמות שווה משתי הערימות; המהלך האחרון מנצח."},
+    "category":"Math and deduction",
+    "path":"games/075-wythoff-nim/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player"]
   }
 ]
