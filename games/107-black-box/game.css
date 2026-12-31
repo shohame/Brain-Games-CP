@@ -1,0 +1,1 @@
+body{text-align:center}.box{display:grid;grid-template-columns:repeat(3,64px);justify-content:center;gap:.35rem}.box button{height:64px}

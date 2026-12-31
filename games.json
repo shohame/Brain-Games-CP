@@ -1197,5 +1197,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"107",
+    "slug":"black-box",
+    "title":{"en":"Black Box Deduction","he":"ניסוי קופסה שחורה"},
+    "description":{"en":"Infer two hidden atoms from a fixed 3x3 ray-style grid.","he":"הסיקו שני אטומים מוסתרים מרשת קופסה שחורה 3x3."},
+    "category":"Additional classics",
+    "path":"games/107-black-box/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

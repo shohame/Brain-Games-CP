@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("finds atoms",async({page})=>{await page.goto("/games/107-black-box/");await page.locator("#box button").nth(0).click();await page.locator("#box button").nth(8).click();await expect(page.locator("#status")).toHaveText("Atoms found!")});
