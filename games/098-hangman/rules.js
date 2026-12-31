@@ -1,0 +1,2 @@
+export const WORD="CAT";export function createInitialState(){return{guesses:[],wrong:0,outcome:null}}
+export function guess(state,letter){if(state.outcome)throw new Error("Game over");if(state.guesses.includes(letter))throw new Error("Already guessed");const guesses=[...state.guesses,letter],wrong=state.wrong+(WORD.includes(letter)?0:1);const outcome=WORD.split("").every(l=>guesses.includes(l))?"win":wrong>=3?"loss":null;return{guesses,wrong,outcome}}

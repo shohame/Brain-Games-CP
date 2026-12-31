@@ -103,7 +103,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 095 | Sequence Reconstruction | sequence-reconstruction | Cards and memory | complete | Reorder shuffled symbols from a briefly shown sequence or logical clues. | Reorder shuffled symbols from a briefly presented sequence or logical ordering clues. |
 | 096 | Word Ladder | word-ladder | Cards and memory | complete | Change one letter per step to reach target using valid same-length words. | Change one letter per step to reach target through valid same-length words; use licensed/local bilingual word sets. |
 | 097 | Anagrams | anagrams | Cards and memory | complete | Rearrange letters into valid target words from a fixed word bank. | Rearrange letters into valid target words from an original or licensed word bank. |
-| 098 | Hangman | hangman | Cards and memory | pending | Guess letters of a hidden word before mistakes run out; use neutral educational visuals. |
+| 098 | Hangman | hangman | Cards and memory | complete | Guess letters of a hidden word before mistakes run out. | Guess letters of a hidden word before mistakes run out; use neutral educational visuals. |
 | 099 | Word Search | word-search | Cards and memory | pending | Find hidden listed words on generated grid including localized directions and keyboard/touch. |
 | 100 | Crossword Mini | mini-crossword | Cards and memory | pending | Solve intersecting word clues from original layouts and locally authored bilingual content. |
 | 101 | Minesweeper | minesweeper | Additional classics | pending | Reveal cells and infer hidden mines from neighbor counts; safe first action and documented solvability mode. |

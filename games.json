@@ -1098,5 +1098,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"098",
+    "slug":"hangman",
+    "title":{"en":"Hangman","he":"איש תלוי"},
+    "description":{"en":"Guess letters of a hidden CAT word before mistakes run out.","he":"נחשו אותיות של המילה CAT לפני שנגמרות הטעויות."},
+    "category":"Cards and memory",
+    "path":"games/098-hangman/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("guesses CAT",async({page})=>{await page.goto("/games/098-hangman/");for(const l of["C","A","T"])await page.getByRole("button",{name:l,exact:true}).click();await expect(page.locator("#status")).toHaveText("Word found!")});
