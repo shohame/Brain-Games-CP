@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Shikaku",rules:"Partition the grid into four 2×2 clue regions.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"Shikaku",rules:"חלקו את הרשת לארבעה אזורים 2×2 לפי הרמזים.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

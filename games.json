@@ -416,5 +416,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"036",
+    "slug":"shikaku",
+    "title":{"en":"Shikaku","he":"שיקאקו"},
+    "description":{"en":"Partition the grid into rectangular clue regions.","he":"חלקו את הרשת למלבנים לפי שטחי הרמזים."},
+    "category":"Logic grids",
+    "path":"games/036-shikaku/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
