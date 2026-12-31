@@ -1,0 +1,8 @@
+import{createInitialState,applyAttempt}from"./rules.js";import{gameTranslations}from"./i18n.js";import{safeRead,safeWrite,SETTINGS_KEY,getGameKey}from"../../shared/js/storage.js";
+const settings=safeRead(SETTINGS_KEY,{});let language=settings.language==="he"?"he":"en",state=createInitialState();const t=k=>gameTranslations[language][k];
+function render(){document.querySelectorAll("[data-i18n]").forEach(n=>n.textContent=t(n.dataset.i18n));document.querySelector("#language-select").value=language;document.querySelector("#theme-select").value=settings.theme||"system";document.querySelector("#status").textContent=state.outcome==="win"?t("win"):state.error?t("invalid"):"";safeWrite(getGameKey("067"),state)}
+document.querySelector("#submit").addEventListener("click",()=>{const ids=["v1","v2","v3"];const values=ids.map(id=>document.querySelector(`#${id}`).value===""?NaN:Number(document.querySelector(`#${id}`).value));state=applyAttempt(state,values);render()});
+document.querySelector("#restart").addEventListener("click",()=>{for(const id of["v1","v2","v3"])document.querySelector(`#${id}`).value="";state=createInitialState();render()});
+document.querySelector("#language-select").addEventListener("change",e=>{language=e.target.value;settings.language=language;safeWrite(SETTINGS_KEY,settings);document.documentElement.lang=language;document.documentElement.dir=language==="he"?"rtl":"ltr";render()});
+document.querySelector("#theme-select").addEventListener("change",e=>{settings.theme=e.target.value;safeWrite(SETTINGS_KEY,settings);document.documentElement.dataset.theme=settings.theme==="system"?"light":settings.theme});
+document.documentElement.lang=language;document.documentElement.dir=language==="he"?"rtl":"ltr";render();

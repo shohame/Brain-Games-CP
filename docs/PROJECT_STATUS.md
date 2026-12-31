@@ -6,10 +6,11 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 66
+- Completed games: 67
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 54
+- Pending games: 53
 - Current game: none
 - Pending games: 80
 - Current game: none
@@ -56,7 +57,7 @@
 - Pending games: 59
 - Current game: none
 - Next game after bootstrap: 067 (number-pyramid)
-- Last test run: 2026-12-31 - game 066 validator passed, 313 unit tests passed and 134/134 E2E tests passed
+- Last test run: 2026-12-31 - game 067 validator passed, 319 unit tests passed and 136/136 E2E tests passed
 - Last test run: 2026-12-31 - game 060 validator passed, 275 unit tests passed and 122 E2E tests passed
 - Last test run: 2026-12-31 - game 059 validator passed, 271 unit tests passed and 120 E2E tests passed
 - Last test run: 2026-12-31 - game 058 validator passed, 267 unit tests passed and 118 E2E tests passed

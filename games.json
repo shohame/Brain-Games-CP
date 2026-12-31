@@ -757,5 +757,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"067",
+    "slug":"number-pyramid",
+    "title":{"en":"Number Pyramid","he":"פירמידת מספרים"},
+    "description":{"en":"Fill missing values using adjacent sums across the rows of a number pyramid.","he":"מלאו ערכים חסרים באמצעות סכומים סמוכים בשורות פירמידת המספרים."},
+    "category":"Math and deduction",
+    "path":"games/067-number-pyramid/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
