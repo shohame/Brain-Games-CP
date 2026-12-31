@@ -779,5 +779,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"069",
+    "slug":"bridge-and-torch",
+    "title":{"en":"Bridge and Torch","he":"גשר ופנס"},
+    "description":{"en":"Cross a bridge with at most two people and one torch while minimizing time.","he":"עברו גשר עם שני אנשים לכל היותר ופנס אחד תוך מינימום זמן."},
+    "category":"Math and deduction",
+    "path":"games/069-bridge-and-torch/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

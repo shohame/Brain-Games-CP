@@ -74,7 +74,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 066 | Magic Square | magic-square | Math and deduction | complete | Place distinct numbers so rows, columns and both main diagonals have equal sum. |
 | 067 | Number Pyramid | number-pyramid | Math and deduction | complete | Fill missing values using adjacent-sum or stated arithmetic relationship across rows. |
 | 068 | Water Jug Puzzle | water-jugs | Math and deduction | complete | Pour, fill and empty two or more fixed-capacity jugs to measure the target volume. |
-| 069 | Bridge and Torch | bridge-and-torch | Math and deduction | pending | Move at most two people across a bridge with one torch; minimize time given individual speeds. |
+| 069 | Bridge and Torch | bridge-and-torch | Math and deduction | complete | Move at most two people across a bridge with one torch; minimize time given individual speeds. |
 | 070 | Missionaries and Cannibals | missionaries-and-cannibals | Math and deduction | pending | Ferry two groups in a limited-capacity boat without the second outnumbering the first where the first is present. |
 | 071 | Jealous Couples Crossing | jealous-couples | Math and deduction | pending | Ferry paired travelers without leaving a participant with another partner unless their own is present; define constraints clearly. |
 | 072 | Counterfeit Coin | counterfeit-coin | Math and deduction | pending | Locate an odd-weight coin with a limited number of balance-scale comparisons; state whether heavier/lighter known. |
