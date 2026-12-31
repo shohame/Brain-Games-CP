@@ -955,5 +955,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"085",
+    "slug":"freecell",
+    "title":{"en":"FreeCell","he":"FreeCell"},
+    "description":{"en":"Move fixed tableau cards into ascending suit foundations using free cells.","he":"העבירו קלפי שולחן קבוע ליסודות חליפה בסדר עולה באמצעות תאים חופשיים."},
+    "category":"Cards and memory",
+    "path":"games/085-freecell/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

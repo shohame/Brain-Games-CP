@@ -90,7 +90,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 082 | Sequence Repeat | sequence-repeat | Cards and memory | complete | Observe growing symbol sequences and reproduce them in order; feedback not dependent on sound/color alone. |
 | 083 | Attribute Matching | attribute-matching | Cards and memory | complete | Select triples in which each attribute is either all same or all different; use original abstract symbols. |
 | 084 | Klondike Solitaire | klondike | Cards and memory | complete | Build ascending suit foundations with tableau descending alternating colors and documented draw mode. |
-| 085 | FreeCell | freecell | Cards and memory | pending | Build suit foundations using tableau alternating sequences and free cells; move capacity enforced. |
+| 085 | FreeCell | freecell | Cards and memory | complete | Build suit foundations using tableau alternating sequences and free cells; move capacity enforced. |
 | 086 | Spider Solitaire | spider | Cards and memory | pending | Build descending rank sequences in tableau; remove completed same-suit runs. |
 | 087 | Pyramid Solitaire | pyramid-solitaire | Cards and memory | pending | Remove exposed card pairs summing to 13 (king alone); clear pyramid under stated draw rules. |
 | 088 | Golf Solitaire | golf-solitaire | Cards and memory | pending | Clear tableau by playing exposed cards adjacent in rank to waste; document ace/king wrapping. |
