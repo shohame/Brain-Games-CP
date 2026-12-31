@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("completes sequence",async({page})=>{await page.goto("/games/109-hidato/");for(let i=1;i<=9;i++)await page.getByRole("button",{name:String(i),exact:true}).click();await expect(page.locator("#status")).toHaveText("Sequence complete!")});

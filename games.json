@@ -1219,5 +1219,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"109",
+    "slug":"hidato",
+    "title":{"en":"Hidato","he":"הידאטו"},
+    "description":{"en":"Place consecutive numbers in adjacent touching cells.","he":"מקמו מספרים רצופים בתאים סמוכים הנוגעים זה בזה."},
+    "category":"Additional classics",
+    "path":"games/109-hidato/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
