@@ -49,5 +49,22 @@
     "status": "complete",
     "difficulty": [],
     "modes": ["solo"]
+  },
+  {
+    "id": "004",
+    "slug": "river-crossing",
+    "title": {
+      "en": "Wolf Sheep and Carrot",
+      "he": "הזאב הכבש והגזר"
+    },
+    "description": {
+      "en": "Ferry the farmer and one item at a time without leaving a dangerous pair.",
+      "he": "העבירו את האיכר ופריט אחד בכל פעם בלי להשאיר זוג מסוכן."
+    },
+    "category": "Board strategy",
+    "path": "games/004-river-crossing/index.html",
+    "status": "complete",
+    "difficulty": [],
+    "modes": ["solo"]
   }
 ]

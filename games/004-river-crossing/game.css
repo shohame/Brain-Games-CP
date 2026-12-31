@@ -1,0 +1,24 @@
+.game-main { padding-bottom: 3rem; }
+.game-toolbar { display: grid; grid-template-columns: repeat(5, minmax(100px, 180px)); gap: 0.75rem; align-items: end; margin: 1.25rem 0; }
+.river { display: grid; grid-template-columns: 38% 24% 38%; min-height: 330px; width: min(900px, 100%); margin: 0 auto; border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-card); background: #79aee8; }
+.bank { position: relative; background: #85a96b; padding: 18px 12px; }
+.bank h2 { margin: 0; font-size: 1rem; text-align: center; }
+.pieces { display: flex; flex-wrap: wrap; align-content: flex-end; align-items: center; justify-content: center; gap: 10px; min-height: 250px; }
+.piece { display: grid; place-items: center; width: clamp(58px, 8vw, 84px); aspect-ratio: 1; border: 2px solid rgba(0,0,0,.12); border-radius: 50%; background: var(--piece-color); color: #fff; font-weight: 900; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
+.piece[data-piece="farmer"] { --piece-color: #3157d5; }
+.piece[data-piece="wolf"] { --piece-color: #59636e; }
+.piece[data-piece="sheep"] { --piece-color: #b0a78f; }
+.piece[data-piece="carrot"] { --piece-color: #d86d33; }
+.water { position: relative; background: linear-gradient(180deg, #79bfe8, #3f8fc4); }
+.boat { position: absolute; left: 50%; bottom: 45px; width: 76%; height: 42px; transform: translateX(-50%); border-radius: 8px 8px 28px 28px; background: #7a5034; border: 4px solid #5b3926; }
+.boat.right { left: 85%; }
+.boat.left { left: 15%; }
+.status { min-height: 3rem; text-align: center; font-size: clamp(1.1rem, 3vw, 1.5rem); font-weight: 800; }
+.rules { max-width: 720px; margin: 1.5rem auto 0; color: var(--color-muted); text-align: center; }
+@media (max-width: 720px) {
+  .game-toolbar { grid-template-columns: 1fr 1fr; }
+  .game-toolbar button:last-child { grid-column: 1 / -1; }
+  .river { min-height: 300px; grid-template-columns: 42% 16% 42%; }
+  .boat { width: 90%; height: 34px; }
+  .piece { width: 52px; font-size: .78rem; }
+}

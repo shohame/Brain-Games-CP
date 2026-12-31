@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wolf Sheep and Carrot</title>
+  <link rel="stylesheet" href="../../shared/css/tokens.css">
+  <link rel="stylesheet" href="../../shared/css/site.css">
+  <link rel="stylesheet" href="./game.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="All games">
+      <span class="brand-mark" aria-hidden="true">BG</span>
+      <span><strong data-i18n="title">Wolf Sheep and Carrot</strong><small data-i18n="home">All games</small></span>
+    </a>
+    <nav class="site-actions" aria-label="Site settings">
+      <label class="select-label" for="language-select">Language
+        <select id="language-select">
+          <option value="en">English</option><option value="he">עברית</option>
+        </select>
+      </label>
+      <label class="select-label" for="theme-select">Theme
+        <select id="theme-select">
+          <option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
+        </select>
+      </label>
+    </nav>
+  </header>
+  <main class="game-main">
+    <h1 data-i18n="title">Wolf Sheep and Carrot</h1>
+    <p class="rules" data-i18n="rules">Carry the farmer and at most one item. Never leave a dangerous pair alone.</p>
+    <section class="game-toolbar" aria-label="Game controls">
+      <label class="select-label" for="cargo"><span data-i18n="cargo">Cargo</span>
+        <select id="cargo">
+          <option value="" data-i18n="none">Nobody else</option>
+          <option value="wolf" data-i18n="wolf">Wolf</option>
+          <option value="sheep" data-i18n="sheep">Sheep</option>
+          <option value="carrot" data-i18n="carrot">Carrot</option>
+        </select>
+      </label>
+      <button id="cross" class="secondary-button" type="button" data-i18n="cross">Cross River</button>
+      <button id="hint" class="secondary-button" type="button" data-i18n="hint">Hint</button>
+      <button id="undo" class="secondary-button" type="button" data-i18n="undo">Undo</button>
+      <button id="restart" class="secondary-button" type="button" data-i18n="restart">Restart</button>
+    </section>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <div class="river" aria-label="River crossing board">
+      <section class="bank" aria-label="Left bank"><h2 data-i18n="left">Left bank</h2><div id="left-bank" class="pieces"></div></section>
+      <div class="water"><div id="boat" class="boat" aria-label="Boat"></div></div>
+      <section class="bank" aria-label="Right bank"><h2 data-i18n="right">Right bank</h2><div id="right-bank" class="pieces"></div></section>
+    </div>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
