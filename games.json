@@ -15,5 +15,22 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "002",
+    "slug": "connect-four",
+    "title": {
+      "en": "Four in a Row",
+      "he": "ארבע בשורה"
+    },
+    "description": {
+      "en": "Drop discs and align four horizontally, vertically or diagonally.",
+      "he": "הפילו דיסקים וצרו רצף של ארבעה אופקית, אנכית או באלכסון."
+    },
+    "category": "Board strategy",
+    "path": "games/002-connect-four/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
   }
 ]
