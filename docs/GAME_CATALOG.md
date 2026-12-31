@@ -96,7 +96,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 088 | Golf Solitaire | golf-solitaire | Cards and memory | complete | Clear tableau by playing exposed cards adjacent in rank to waste; document ace/king wrapping. |
 | 089 | TriPeaks Solitaire | tripeaks-solitaire | Cards and memory | complete | Clear exposed cards on three peaks using rank-adjacent moves and stock. |
 | 090 | Accordion Solitaire | accordion-solitaire | Cards and memory | complete | Compress row of cards by matching rank/suit to allowed prior cards; minimize remaining piles. |
-| 091 | Clock Solitaire | clock-solitaire | Cards and memory | pending | Distribute/reveal cards by rank into clock piles before the final king; present outcome rules honestly. |
+| 091 | Clock Solitaire | clock-solitaire | Cards and memory | complete | Distribute/reveal cards by rank into clock piles before the final king; present outcome rules honestly. |
 | 092 | Mahjong Solitaire | mahjong-solitaire | Cards and memory | pending | Remove identical exposed free tiles from original layered layouts; guarantee solvable arrangements. |
 | 093 | Concentration Numbers | number-memory | Cards and memory | pending | View numbered positions briefly then select in ascending or specified order; adapt difficulty. |
 | 094 | Visual Pattern Recall | visual-pattern-recall | Cards and memory | pending | Memorize highlighted grid pattern, reproduce after hiding; grade exactness and avoid color-only cues. |

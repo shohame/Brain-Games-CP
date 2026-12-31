@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 90
+- Completed games: 91
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 37
@@ -55,7 +55,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 091 (clock-solitaire)
+- Next game after bootstrap: 092 (mahjong-solitaire)
+- Last test run: 2026-12-31 - game 091 validator passed, 438 unit tests passed and 184/184 E2E tests passed
 - Last test run: 2026-12-31 - game 090 validator passed, 434 unit tests passed and 182/182 E2E tests passed
 - Last test run: 2026-12-31 - game 089 validator passed, 430 unit tests passed and 180/180 E2E tests passed
 - Last test run: 2026-12-31 - game 088 validator passed, 427 unit tests passed and 178/178 E2E tests passed
@@ -104,6 +105,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
+- ID: none
+- Phase/steps completed: game 091 implementation, tests, registry and documentation complete
+- Files under work: none (game 091 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 092
+- Test evidence: validator passed; unit 438/438 passed; E2E 184/184 passed
+- Resume action: commit and push game 091, verify the remote, then implement Mahjong Solitaire.
 - ID: none
 - Phase/steps completed: game 090 implementation, tests, registry and documentation complete
 - Files under work: none (game 090 milestone ready to commit)

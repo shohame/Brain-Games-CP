@@ -1021,5 +1021,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"091",
+    "slug":"clock-solitaire",
+    "title":{"en":"Clock Solitaire","he":"סוליטר שעון"},
+    "description":{"en":"Reveal cards into twelve clock-pile positions before the final king.","he":"חשפו קלפים למקום ה-12 בשעון לפני המלך האחרון."},
+    "category":"Cards and memory",
+    "path":"games/091-clock-solitaire/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

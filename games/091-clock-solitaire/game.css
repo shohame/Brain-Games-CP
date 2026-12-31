@@ -1,0 +1,1 @@
+.game-main{text-align:center;padding-bottom:3rem}.clock{display:grid;grid-template-columns:repeat(4,72px);justify-content:center;gap:.5rem;margin:1.25rem}.clock button{height:72px;border:2px solid var(--color-border);border-radius:50%;font-weight:900}.status{min-height:2rem;font-weight:800}
