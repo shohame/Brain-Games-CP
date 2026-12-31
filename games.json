@@ -1340,5 +1340,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"120",
+    "slug":"tower-of-london",
+    "title":{"en":"Tower of London","he":"מגדל לונדון"},
+    "description":{"en":"Rearrange colored balls among unequal-capacity pegs to a target.","he":"סדרו כדורים צבעוניים על יתדות קיבולת לא שווה לפי יעד."},
+    "category":"Additional classics",
+    "path":"games/120-tower-of-london/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

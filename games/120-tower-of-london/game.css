@@ -1,0 +1,1 @@
+body{text-align:center}.pegs{display:flex;justify-content:center;gap:.75rem}.peg{width:120px;min-height:140px;border:2px solid var(--color-border);border-radius:12px}

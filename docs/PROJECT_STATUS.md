@@ -6,8 +6,10 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 119
+- Completed games: 120
 - In-progress games: 0
+- Pending games: 0
+- Next game after bootstrap: none
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 20
@@ -57,7 +59,7 @@
 - Pending games: 59
 - Current game: none
 - Next game after bootstrap: none
-- Last test run: 2026-12-31 - game 100 validator passed with 100 games, 466 unit tests passed and 194/194 E2E tests passed
+- Last test run: 2026-12-31 - game 120 validator passed with 120 games, 509 unit tests passed and 214/214 E2E tests passed
 - Last test run: 2026-12-31 - game 092 validator passed, 466 unit tests passed and 194/194 E2E tests passed
 - Last test run: 2026-12-31 - game 091 validator passed, 438 unit tests passed and 184/184 E2E tests passed
 - Last test run: 2026-12-31 - game 090 validator passed, 434 unit tests passed and 182/182 E2E tests passed
@@ -109,8 +111,11 @@
 
 ## Current work
 - ID: none
-- Phase/steps completed: game 100 completed; catalog reaches 100 playable games
-- Files under work: none (100-game milestone ready to commit)
+- Phase/steps completed: game 120 completed; catalog reaches 120 playable games
+- Files under work: none (120-game milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote
+- Test evidence: validator passed; unit 509/509 passed; E2E 214/214 passed
+- Resume action: commit and push game 120; project catalog complete.
 - Remaining steps: stage milestone-owned files, commit and push, verify remote
 - Test evidence: validator passed; unit 466/466 passed; E2E 194/194 passed
 - Resume action: commit and push game 100, verify the remote; project catalog milestone complete.

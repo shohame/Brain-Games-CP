@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("moves ball",async({page})=>{await page.goto("/games/120-tower-of-london/");await page.locator("#pegs button").nth(0).click();await page.locator("#pegs button").nth(2).click();await expect(page.locator("#pegs button").nth(2)).toContainText("B")});
