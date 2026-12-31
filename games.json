@@ -790,5 +790,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"070",
+    "slug":"missionaries-and-cannibals",
+    "title":{"en":"Missionaries and Cannibals","he":"מיסיונרים וקניבלים"},
+    "description":{"en":"Ferry three missionaries and three cannibals safely across a river.","he":"העבירו בבטחה שלושה מיסיונרים ושלושה קניבלים מעבר לנהר."},
+    "category":"Math and deduction",
+    "path":"games/070-missionaries-and-cannibals/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
