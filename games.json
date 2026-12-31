@@ -1153,5 +1153,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"103",
+    "slug":"samegame",
+    "title":{"en":"SameGame","he":"SameGame"},
+    "description":{"en":"Remove connected equal-symbol groups and clear the board.","he":"הסירו קבוצות מחוברות של סמלים שווים ונקו את הלוח."},
+    "category":"Additional classics",
+    "path":"games/103-samegame/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

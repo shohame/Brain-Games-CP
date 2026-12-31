@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("removes group",async({page})=>{await page.goto("/games/103-samegame/");await page.locator("#grid button").nth(0).click();await expect(page.locator("#grid button").nth(0)).toHaveText("")});
