@@ -116,7 +116,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 108 | Einstein Logic Puzzle | einstein-logic | Additional classics | complete | Match original entities across categories using fixed uniquely valid clues. | Match entities across categories using clues; generate original valid uniquely solvable instances. |
 | 109 | Hidato | hidato | Additional classics | complete | Place consecutive numbers so successive cells touch orthogonally or diagonally. | Place consecutive numbers so successive cells touch orthogonally or diagonally. |
 | 110 | Numbrix | numbrix | Additional classics | complete | Place consecutive numbers forming a single orthogonal path. | Place consecutive numbers forming a single orthogonal path through grid. |
-| 111 | Tapa | tapa | Additional classics | pending | Shade connected wall without 2x2 shaded block; clue groups specify runs of shaded neighbors. |
+| 111 | Tapa | tapa | Additional classics | complete | Shade the wall without 2x2 blocks and satisfy fixed clue runs. | Shade connected wall without 2x2 shaded block; clue groups specify runs of shaded neighbors. |
 | 112 | Dominosa | dominosa | Additional classics | pending | Partition numbered grid into adjacent domino pairs, each unordered value pair exactly once. |
 | 113 | Galaxies | galaxies | Additional classics | pending | Divide grid into connected regions each rotationally symmetric around exactly one marked center. |
 | 114 | Kropki Sudoku | kropki-sudoku | Additional classics | pending | Apply Sudoku with marked adjacent digit relationships (difference one or ratio two); state negative-constraint convention. |

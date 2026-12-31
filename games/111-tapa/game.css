@@ -1,0 +1,1 @@
+body{text-align:center}.board{display:grid;grid-template-columns:repeat(4,64px);justify-content:center;gap:.35rem}.board button.shaded{background:#333;color:white}

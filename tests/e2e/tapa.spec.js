@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("toggles cell",async({page})=>{await page.goto("/games/111-tapa/");await page.locator("#board button").nth(2).click();await expect(page.locator("#board button").nth(2)).not.toBeEmpty()});

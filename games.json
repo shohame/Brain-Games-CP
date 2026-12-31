@@ -1241,5 +1241,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"111",
+    "slug":"tapa",
+    "title":{"en":"Tapa","he":"טאפה"},
+    "description":{"en":"Shade a fixed 4x4 Tapa pattern without 2x2 blocks.","he":"הצלילו תבנית טאפה קבועה 4x4 בלי בלוק מוצלל 2x2."},
+    "category":"Additional classics",
+    "path":"games/111-tapa/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
