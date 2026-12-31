@@ -6,7 +6,8 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 100
+- Completed games: 101
+- In-progress games: 0
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 20

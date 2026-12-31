@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("reveals safe cell",async({page})=>{await page.goto("/games/101-minesweeper/");await page.locator("#board button").nth(0).click();await expect(page.locator("#board button").nth(0)).toBeDisabled()});

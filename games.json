@@ -1131,5 +1131,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"101",
+    "slug":"minesweeper",
+    "title":{"en":"Minesweeper","he":"מוקשים"},
+    "description":{"en":"Reveal safe 5x5 cells using neighbor-mine counts.","he":"חשפו תאים בטוחים ברשת 5x5 בעזרת מספר מוקשים שכנים."},
+    "category":"Additional classics",
+    "path":"games/101-minesweeper/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
