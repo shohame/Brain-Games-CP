@@ -141,5 +141,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"011",
+    "slug":"hex",
+    "title":{"en":"Hex","he":"הקס"},
+    "description":{"en":"Connect opposite sides with your stones.","he":"חברו צלעות מנוגדות באמצעות האבנים שלכם."},
+    "category":"Board strategy",
+    "path":"games/011-hex/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
