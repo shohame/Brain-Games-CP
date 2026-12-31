@@ -1087,5 +1087,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"097",
+    "slug":"anagrams",
+    "title":{"en":"Anagrams","he":"אנגרמות"},
+    "description":{"en":"Rearrange SILENT to spell LISTEN.","he":"סדרו את האותיות SILENT כדי להרכיב LISTEN."},
+    "category":"Cards and memory",
+    "path":"games/097-anagrams/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

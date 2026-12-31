@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("forms LISTEN",async({page})=>{await page.goto("/games/097-anagrams/");for(const l of["L","I","S","T","E","N"])await page.getByRole("button",{name:l,exact:true}).click();await expect(page.locator("#status")).toHaveText("LISTEN!")});

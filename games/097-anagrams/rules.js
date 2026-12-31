@@ -1,0 +1,2 @@
+export const LETTERS=["S","I","L","E","N","T"];export function createInitialState(){return{selected:[],outcome:null}}
+export function select(state,letter){if(state.outcome)throw new Error("Game over");if(!LETTERS.includes(letter)||state.selected.includes(letter))throw new Error("Invalid letter");const selected=[...state.selected,letter];const word=selected.join("");return{selected,outcome:word==="LISTEN"?"win":selected.length===6?"loss":null}}
