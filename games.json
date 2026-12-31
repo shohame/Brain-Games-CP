@@ -460,5 +460,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"040",
+    "slug":"kurodoko",
+    "title":{"en":"Kurodoko","he":"קורודוקו"},
+    "description":{"en":"Shade separated cells in a numbered grid.","he":"צללו תאים מופרדים ברשת ממוספרת."},
+    "category":"Logic grids",
+    "path":"games/040-kurodoko/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

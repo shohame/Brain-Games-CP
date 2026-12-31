@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Kurodoko",rules:"Shade separated cells while preserving the numbered clues.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"קורודוקו",rules:"צללו תאים מופרדים ושמרו על רמזי המספרים.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};
