@@ -724,5 +724,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"064",
+    "slug":"target-numbers",
+    "title":{"en":"Target Numbers","he":"מספרי יעד"},
+    "description":{"en":"Combine supplied numbers with arithmetic operations to hit or approach a target.","he":"חברו מספרים נתונים בפעולות חשבון כדי להגיע ליעד או להתקרב אליו."},
+    "category":"Math and deduction",
+    "path":"games/064-target-numbers/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
