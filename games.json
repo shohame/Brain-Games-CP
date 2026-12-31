@@ -966,5 +966,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"086",
+    "slug":"spider",
+    "title":{"en":"Spider Solitaire","he":"ספיידר סוליטר"},
+    "description":{"en":"Build descending rank sequences and remove completed same-suit runs.","he":"בנו רצפי דירוג יורדים והסירו רצפים שלמים מאותה חליפה."},
+    "category":"Cards and memory",
+    "path":"games/086-spider/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
