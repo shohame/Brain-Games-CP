@@ -328,5 +328,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"028",
+    "slug":"nurikabe",
+    "title":{"en":"Nurikabe","he":"נוריקבה"},
+    "description":{"en":"Shade a river while preserving numbered islands.","he":"צללו נהר ושמרו איים ממוספרים."},
+    "category":"Logic grids",
+    "path":"games/028-nurikabe/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

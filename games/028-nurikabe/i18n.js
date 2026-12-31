@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Nurikabe",rules:"Shade a connected river with no 2×2 block while preserving numbered islands.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"Nurikabe",rules:"צללו נהר מחובר בלי בלוק 2×2 ושמרו את האיים הממוספרים.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};
