@@ -273,5 +273,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"023",
+    "slug":"arithmetic-grid",
+    "title":{"en":"Arithmetic Cage Grid","he":"רשת תרגיל חשבון"},
+    "description":{"en":"Fill a Latin grid and satisfy paired cage sums.","he":"מלאו רשת לטינית וסכמו כל זוג כלוב."},
+    "category":"Logic grids",
+    "path":"games/023-arithmetic-grid/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
