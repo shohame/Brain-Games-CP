@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Sokoban",rules:"Push the crate onto the goal. Never push two crates or into walls.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"Sokoban",rules:"דחפו את הארגז למטרה. לעולם אל דחפו קירות או ארגזים חוסמים.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

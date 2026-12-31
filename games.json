@@ -493,5 +493,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"043",
+    "slug":"sokoban",
+    "title":{"en":"Sokoban","he":"Sokoban"},
+    "description":{"en":"Push the crate onto the goal.","he":"דחפו את הארגז למטרה."},
+    "category":"Spatial puzzles",
+    "path":"games/043-sokoban/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
