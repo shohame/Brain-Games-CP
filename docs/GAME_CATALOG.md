@@ -58,7 +58,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 050 | Chinese Checkers | chinese-checkers | Spatial puzzles | complete | Move or chain jumps on a star board toward opposite home triangle under documented multiplayer rules. |
 | 051 | Knight Tour | knight-tour | Spatial puzzles | complete | Visit every square exactly once with chess-knight moves; offer open or closed tour where solvable. |
 | 052 | Eight Queens | eight-queens | Spatial puzzles | complete | Place eight queens on chessboard so no pair attacks along row, column or diagonal. |
-| 053 | Lights Out | lights-out | Spatial puzzles | pending | Toggle cell and selected neighbors to turn all lights off; generate reachable states. |
+| 053 | Lights Out | lights-out | Spatial puzzles | complete | Toggle cell and selected neighbors to turn all lights off; generate reachable states. |
 | 054 | Pipe Connection | pipe-connection | Spatial puzzles | pending | Rotate pipe tiles until goal network is connected with required endpoints and no improper leaks. |
 | 055 | Number Link | number-link | Spatial puzzles | pending | Link equal endpoints using disjoint orthogonal paths satisfying specified full-board-coverage rule. |
 | 056 | Maze Escape | maze-escape | Spatial puzzles | pending | Navigate a procedurally generated maze toward exit; guarantee a path and handle wall collisions. |

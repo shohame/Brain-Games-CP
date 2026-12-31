@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Lights Out",rules:"Toggle a cell and its orthogonal neighbors to turn all lights off.",restart:"Restart",solved:"All lights off!",home:"All games"},he:{title:"הכבת אורות",rules:"החליפו תא והשכנים האנכיים והאופקיים כדי לכבות את כל האורות.",restart:"התחלה מחדש",solved:"כל האורות כבויים!",home:"כל המשחקים"}};

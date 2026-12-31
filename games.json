@@ -603,5 +603,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"053",
+    "slug":"lights-out",
+    "title":{"en":"Lights Out","he":"הכבת אורות"},
+    "description":{"en":"Toggle a cell and its neighbors to turn all lights off.","he":"החליפו תא והשכנים כדי לכבות את כל האורות."},
+    "category":"Spatial puzzles",
+    "path":"games/053-lights-out/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
