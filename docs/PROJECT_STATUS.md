@@ -15,8 +15,8 @@
 - Next game after bootstrap: 002 (connect-four)
 - Last test run: 2026-12-31 - validator passed, 1 unit test passed, 2 E2E tests passed
 - Optional artwork backlog: none yet (not a release blocker)
-- Unresolved blockers: none for bootstrap; deployment status pending verification after push
-- Deployment: workflow configured; live deployment not yet verified
+- Unresolved blockers: GitHub Pages is not enabled/configured for GitHub Actions
+- Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
 - ID: none
