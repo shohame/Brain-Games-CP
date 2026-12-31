@@ -1,0 +1,6 @@
+export const SIZE=5;
+export const ENDPOINTS={1:[0,24],2:[4,20]};
+export function createInitialState(){const board=Array(25).fill(null);board[0]=1;board[24]=1;board[4]=2;board[20]=2;return{board,selected:null,outcome:null,winner:null}}
+export function getLegalActions(state){if(state.outcome||state.selected===null)return[];const r=Math.floor(state.selected/SIZE),c=state.selected%SIZE,actions=[];for(const[dr,dc]of[[-1,0],[1,0],[0,-1],[0,1]]){const rr=r+dr,cc=c+dc;if(rr>=0&&rr<SIZE&&cc>=0&&cc<SIZE){const to=rr*SIZE+cc;if(state.board[to]===null)actions.push(to)}}return actions}
+export function applyAction(state,to){if(state.selected===null)throw new Error("Select an endpoint");const number=state.board[state.selected];if(!getLegalActions(state).includes(to))throw new Error("Illegal link");const board=state.board.slice();board[to]=number;const goal=ENDPOINTS[number].includes(to)&&to!==state.selected;const result=goal?evaluateState({board,selected:null,outcome:null,winner:null})?null:null:null;return{board,selected:goal?null:to,outcome:null,winner:null}}
+export function evaluateState(state){const solved=state.board[0]===1&&state.board[24]===1&&state.board[4]===2&&state.board[20]===2&&state.board.filter(v=>v!==null).length>=25;return solved?{outcome:"win",winner:"player"}:{outcome:null,winner:null}}

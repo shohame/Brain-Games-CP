@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Number Link",rules:"Select equal endpoints and connect them with adjacent disjoint paths.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"קישור מספרים",rules:"בחרו נקודות שוות וחברו אותן במסלולים סמוכים ונפרדים.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

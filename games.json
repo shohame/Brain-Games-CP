@@ -625,5 +625,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"055",
+    "slug":"number-link",
+    "title":{"en":"Number Link","he":"קישור מספרים"},
+    "description":{"en":"Link equal endpoints with disjoint adjacent paths.","he":"חברו נקודות שוות במסלולים סמוכים ונפרדים."},
+    "category":"Spatial puzzles",
+    "path":"games/055-number-link/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
