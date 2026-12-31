@@ -1318,5 +1318,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"118",
+    "slug":"sliding-coin-swap",
+    "title":{"en":"Sliding Coin Swap","he":"החלפת מטבעות הזזה"},
+    "description":{"en":"Move labeled coins through one empty neighboring position.","he":"הזיזו מטבעות מסומנים למקום ריק שכנה."},
+    "category":"Additional classics",
+    "path":"games/118-sliding-coin-swap/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
