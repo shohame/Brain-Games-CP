@@ -1010,5 +1010,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"090",
+    "slug":"accordion-solitaire",
+    "title":{"en":"Accordion Solitaire","he":"אקורדיון סוליטר"},
+    "description":{"en":"Compress a card row by matching rank or suit to allowed prior cards.","he":"דחסו שורת קלפים על ידי התאמת דרגה או חליפה לקלף קודם מותר."},
+    "category":"Cards and memory",
+    "path":"games/090-accordion-solitaire/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
