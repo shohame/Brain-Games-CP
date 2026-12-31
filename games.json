@@ -350,5 +350,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"030",
+    "slug":"akari",
+    "title":{"en":"Akari","he":"אקארי"},
+    "description":{"en":"Place lamps to illuminate every open cell.","he":"הציבו מנורות להאיר כל תא פתוח."},
+    "category":"Logic grids",
+    "path":"games/030-akari/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

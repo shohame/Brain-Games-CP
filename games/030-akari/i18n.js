@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Akari",rules:"Place lamps on open cells to illuminate the board and obey wall clues.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"אקארי",rules:"הציבו מנורות בתאים פתוחים להאיר את הלוח ולעקוב אחרי רמזי הקירות.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};
