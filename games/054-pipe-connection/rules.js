@@ -1,0 +1,3 @@
+export function createInitialState(){const rotations=[0,1,1,0,1,2,0,1,0,1,2,1,1,0,1,0];return{rotations,outcome:null,winner:null}}
+export function rotateCell(state,index){if(!Number.isInteger(index)||index<0||index>=16)throw new RangeError("Invalid pipe");const rotations=state.rotations.slice();rotations[index]=(rotations[index]+1)%4;const solved=rotations.every(v=>v===0);return{rotations,outcome:solved?"win":null,winner:solved?"player":null}}
+export function evaluateState(state){const solved=state.rotations.every(v=>v===0);return solved?{outcome:"win",winner:"player"}:{outcome:null,winner:null}}

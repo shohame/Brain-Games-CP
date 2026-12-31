@@ -614,5 +614,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"054",
+    "slug":"pipe-connection",
+    "title":{"en":"Pipe Connection","he":"חיבור צינורות"},
+    "description":{"en":"Rotate pipe tiles to connect the network.","he":"סובבו צינורות לחיבור הרשת."},
+    "category":"Spatial puzzles",
+    "path":"games/054-pipe-connection/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

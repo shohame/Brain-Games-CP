@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Pipe Connection",rules:"Rotate pipe tiles until all pipes align.",restart:"Restart",solved:"Network connected!",home:"All games"},he:{title:"חיבור צינורות",rules:"סובבו את אריחי הצינורות עד שכל הצינורות מיושרים.",restart:"התחלה מחדש",solved:"הרשת מחוברת!",home:"כל המשחקים"}};

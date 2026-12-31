@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 53
+- Completed games: 54
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 81
@@ -39,8 +39,11 @@
 - Current game: none
 - Pending games: 67
 - Current game: none
-- Next action: implement game 054 (pipe-connection).
-- Next game after bootstrap: 054 (pipe-connection)
+- Pending games: 66
+- Current game: none
+- Next action: implement game 055 (number-link).
+- Next game after bootstrap: 055 (number-link)
+- Last test run: 2026-12-31 - game 054 validator passed, 251 unit tests passed and 110 E2E tests passed
 - Last test run: 2026-12-31 - game 053 validator passed, 247 unit tests passed and 108 E2E tests passed
 - Last test run: 2026-12-31 - game 052 validator passed, 243 unit tests passed and 106 E2E tests passed
 - Last test run: 2026-12-31 - game 051 validator passed, 238 unit tests passed and 104 E2E tests passed
@@ -61,12 +64,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
-- ID: 053
-- Phase/steps completed: game 053 implementation, tests, registry and documentation complete
-- Files under work: none (game 053 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 054
-- Test evidence: validator passed; unit 247/247 passed; E2E 108/108 passed
-- Resume action: commit and push game 053, verify the remote, then implement Pipe Connection.
+- ID: 054
+- Phase/steps completed: game 054 implementation, tests, registry and documentation complete
+- Files under work: none (game 054 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 055
+- Test evidence: validator passed; unit 251/251 passed; E2E 110/110 passed
+- Resume action: commit and push game 054, verify the remote, then implement Number Link.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.
