@@ -1,0 +1,1 @@
+.tiles{display:flex;justify-content:center;gap:.5rem;margin:1.25rem}.tile{width:64px;height:64px;border:2px solid var(--color-border);border-radius:8px;font-weight:900}.tile.removed{opacity:.15}body{text-align:center;padding-bottom:3rem}

@@ -1032,5 +1032,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"092",
+    "slug":"mahjong-solitaire",
+    "title":{"en":"Mahjong Solitaire","he":"סוליטר מהג׳ונג"},
+    "description":{"en":"Remove identical exposed free tiles from a fixed solvable layout.","he":"הסירו אריחים חשופים חופשיים תואמים מתצורה קבועה פתירה."},
+    "category":"Cards and memory",
+    "path":"games/092-mahjong-solitaire/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
