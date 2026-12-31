@@ -636,5 +636,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"056",
+    "slug":"maze-escape",
+    "title":{"en":"Maze Escape","he":"בריחת מבוך"},
+    "description":{"en":"Navigate open cells and reach the exit.","he":"נווטו בתאים הפתוחים והגיעו ליציאה."},
+    "category":"Spatial puzzles",
+    "path":"games/056-maze-escape/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

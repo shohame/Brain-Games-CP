@@ -61,7 +61,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 053 | Lights Out | lights-out | Spatial puzzles | complete | Toggle cell and selected neighbors to turn all lights off; generate reachable states. |
 | 054 | Pipe Connection | pipe-connection | Spatial puzzles | complete | Rotate pipe tiles until goal network is connected with required endpoints and no improper leaks. |
 | 055 | Number Link | number-link | Spatial puzzles | complete | Link equal endpoints using disjoint orthogonal paths satisfying specified full-board-coverage rule. |
-| 056 | Maze Escape | maze-escape | Spatial puzzles | pending | Navigate a procedurally generated maze toward exit; guarantee a path and handle wall collisions. |
+| 056 | Maze Escape | maze-escape | Spatial puzzles | complete | Navigate a procedurally generated maze toward exit; guarantee a path and handle wall collisions. |
 | 057 | Mirror Laser Puzzle | mirror-laser | Spatial puzzles | pending | Place or rotate mirrors so a ray reaches required targets; handle loops and barriers. |
 | 058 | Cube Net Folding | cube-net-folding | Spatial puzzles | pending | Identify or construct six-square nets that fold into a cube without overlap. |
 | 059 | Matchstick Squares | matchstick-squares | Spatial puzzles | pending | Move a specified number of virtual sticks to achieve a target number of squares or pattern. |

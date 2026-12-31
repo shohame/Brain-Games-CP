@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Maze Escape",rules:"Navigate open cells and reach the exit.",restart:"Restart",solved:"Exit reached!",home:"All games"},he:{title:"בריחת מבוך",rules:"נווטו בתאים הפתוחים והגיעו ליציאה.",restart:"התחלה מחדש",solved:"הגעתם ליציאה!",home:"כל המשחקים"}};
