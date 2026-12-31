@@ -251,5 +251,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"021",
+    "slug":"sudoku",
+    "title":{"en":"Sudoku","he":"סודוקו"},
+    "description":{"en":"Fill every row, column and box with digits 1–9.","he":"מלאו כל שורה, עמודה וקופסה במספרים 1–9."},
+    "category":"Logic grids",
+    "path":"games/021-sudoku/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
