@@ -977,5 +977,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"087",
+    "slug":"pyramid-solitaire",
+    "title":{"en":"Pyramid Solitaire","he":"פירמידת סוליטר"},
+    "description":{"en":"Remove exposed card pairs summing to 13, with kings alone.","he":"הסירו זוגות קלפים חשופים שסכומם 13, ומלך לבד."},
+    "category":"Cards and memory",
+    "path":"games/087-pyramid-solitaire/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

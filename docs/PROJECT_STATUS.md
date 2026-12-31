@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 86
+- Completed games: 87
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 37
@@ -55,7 +55,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 087 (pyramid-solitaire)
+- Next game after bootstrap: 088 (golf-solitaire)
+- Last test run: 2026-12-31 - game 087 validator passed, 424 unit tests passed and 176/176 E2E tests passed
 - Last test run: 2026-12-31 - game 086 validator passed, 420 unit tests passed and 174/174 E2E tests passed
 - Last test run: 2026-12-31 - game 085 validator passed, 417 unit tests passed and 172/172 E2E tests passed
 - Last test run: 2026-12-31 - game 084 validator passed, 413 unit tests passed and 170/170 E2E tests passed
@@ -100,6 +101,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
+- ID: none
+- Phase/steps completed: game 087 implementation, tests, registry and documentation complete
+- Files under work: none (game 087 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 088
+- Test evidence: validator passed; unit 424/424 passed; E2E 176/176 passed
+- Resume action: commit and push game 087, verify the remote, then implement Golf Solitaire.
 - ID: none
 - Phase/steps completed: game 086 implementation, tests, registry and documentation complete
 - Files under work: none (game 086 milestone ready to commit)

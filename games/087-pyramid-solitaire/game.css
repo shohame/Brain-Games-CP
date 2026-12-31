@@ -1,0 +1,1 @@
+.game-main{text-align:center;padding-bottom:3rem}.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem;margin:1.25rem}.card{width:58px;height:72px;border:2px solid var(--color-border);border-radius:8px;font-weight:900}.card.selected{outline:3px solid var(--color-accent)}.card.removed{opacity:.15}.status{min-height:2rem;font-weight:800}
