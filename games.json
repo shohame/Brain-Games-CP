@@ -119,5 +119,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"009",
+    "slug":"nine-mens-morris",
+    "title":{"en":"Nine Men's Morris","he":"תשעה גברים"},
+    "description":{"en":"Form mills and remove opposing pieces.","he":"צרו שלשות והסירו אבנים יריבות."},
+    "category":"Board strategy",
+    "path":"games/009-nine-mens-morris/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]

@@ -1,0 +1,3 @@
+import {test,expect} from "@playwright/test";
+test("places a piece and restarts",async({page})=>{await page.goto("/games/009-nine-mens-morris/");await page.selectOption("#mode","local");await page.locator('[data-point="0"]').click();await expect(page.locator('[data-point="0"] .piece')).toBeVisible();await page.click("#restart");await expect(page.locator(".piece")).toHaveCount(0)});
+test("supports Hebrew and mobile",async({page})=>{await page.setViewportSize({width:375,height:667});await page.goto("/games/009-nine-mens-morris/");await page.selectOption("#language-select","he");await expect(page.locator("html")).toHaveAttribute("lang","he");await expect(page.locator(".board")).toBeVisible()});
