@@ -6,12 +6,14 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 12
+- Completed games: 13
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 108
+- Pending games: 107
 - Current game: none
-- Next action: implement game 013 (maze-race).
+- Next action: implement game 014 (oware).
+- Next game after bootstrap: 014 (oware)
+- Last test run: 2026-12-31 - game 013 validator passed, 66 unit tests passed and 28 E2E tests passed
 - Next game after bootstrap: 013 (maze-race)
 - Last test run: 2026-12-31 - game 012 validator passed, 61 unit tests passed and 26 E2E tests passed
 - Last test run: 2026-12-31 - game 011 validator passed, 56 unit tests passed and 24 E2E tests passed
@@ -20,12 +22,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
-- ID: 012
-- Phase/steps completed: game 012 implementation, tests, registry and documentation complete
-- Files under work: none (game 012 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 013
-- Test evidence: validator passed; unit 61/61 passed; E2E 26/26 passed
-- Resume action: commit and push game 012, verify the remote, then implement Maze Race.
+- ID: 013
+- Phase/steps completed: game 013 implementation, tests, registry and documentation complete
+- Files under work: none (game 013 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 014
+- Test evidence: validator passed; unit 66/66 passed; E2E 28/28 passed
+- Resume action: commit and push game 013, verify the remote, then implement Oware.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

@@ -163,5 +163,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"013",
+    "slug":"maze-race",
+    "title":{"en":"Maze Race","he":"מרוץ מבוך"},
+    "description":{"en":"Move across the board and place walls while keeping routes open.","he":"נווטו על הלוח והניחו קירות תוך שמירת המסלולים פתוחים."},
+    "category":"Board strategy",
+    "path":"games/013-maze-race/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
