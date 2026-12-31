@@ -83,5 +83,19 @@
     "status": "complete",
     "difficulty": ["easy", "medium", "hard"],
     "modes": ["local-two-player", "computer"]
+  },
+  {
+    "id": "006",
+    "slug": "chess",
+    "title": {"en":"Chess","he":"שחמט"},
+    "description": {
+      "en":"Use standard chess movement, castling, en passant and checkmate.",
+      "he":"השתמשו במהלכי שחמט סטנדרטיים, הצרחה, אכילת דרך ומט."
+    },
+    "category":"Board strategy",
+    "path":"games/006-chess/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
