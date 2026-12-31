@@ -97,5 +97,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"007",
+    "slug":"reversi",
+    "title":{"en":"Reversi","he":"רברסי"},
+    "description":{"en":"Place discs to flank and turn opposing lines.","he":"הניחו דיסקים כדי לכתר ולהפוך שורות יריב."},
+    "category":"Board strategy",
+    "path":"games/007-reversi/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]

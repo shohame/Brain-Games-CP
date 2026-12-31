@@ -12,7 +12,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 004 | Wolf Sheep and Carrot | river-crossing | Board strategy | complete | Ferry wolf, sheep and carrot with a farmer and one-item boat without leaving a dangerous pair alone. |
 | 005 | Checkers | checkers | Board strategy | complete | Move diagonally, capture by jumping and promote to kings; document the chosen draughts variant. |
 | 006 | Chess | chess | Board strategy | complete | Standard chess: legal movement, checkmate/draw, promotion, castling and en passant; legal moves verified. |
-| 007 | Reversi | reversi | Board strategy | pending | Place discs to flank opponent lines, flip captured discs, pass if no legal moves; majority wins. |
+| 007 | Reversi | reversi | Board strategy | complete | Place discs to flank opponent lines, flip captured discs, pass if no legal moves; majority wins. |
 | 008 | Gomoku | gomoku | Board strategy | pending | Alternate stones on a grid; first to make a line of five wins under documented variant rules. |
 | 009 | Nine Mens Morris | nine-mens-morris | Board strategy | pending | Place and move stones to form mills; remove opposing stones and defeat opponent by immobilization or reduction. |
 | 010 | Three Mens Morris | three-mens-morris | Board strategy | pending | Place three stones each, then move along board connections to form a line; prevent endless repetition. |
