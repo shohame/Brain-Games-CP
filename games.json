@@ -669,5 +669,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"059",
+    "slug":"matchstick-squares",
+    "title":{"en":"Matchstick Squares","he":"ריבועי גפרורים"},
+    "description":{"en":"Toggle sticks to form the target square pattern.","he":"החליפו גפרורים כדי ליצור את תבנית הריבועים."},
+    "category":"Spatial puzzles",
+    "path":"games/059-matchstick-squares/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

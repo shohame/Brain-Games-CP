@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Matchstick Squares",rules:"Toggle sticks to form the target square pattern.",restart:"Restart",solved:"Pattern complete!",home:"All games"},he:{title:"ריבועי גפרורים",rules:"החליפו גפרורים כדי ליצור את תבנית הריבועים.",restart:"התחלה מחדש",solved:"התבנית הושלמה!",home:"כל המשחקים"}};
