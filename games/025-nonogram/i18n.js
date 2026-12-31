@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Nonogram",rules:"Shade cells so every row and column matches its clues.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"נונוגרם",rules:"צבעו תאים כדי שכל שורה ועמודה תואמת את הרמזים.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

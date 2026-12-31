@@ -295,5 +295,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"025",
+    "slug":"nonogram",
+    "title":{"en":"Nonogram","he":"נונוגרם"},
+    "description":{"en":"Shade cells to match row and column clues.","he":"צבעו תאים לפי רמזי שורות ועמודות."},
+    "category":"Logic grids",
+    "path":"games/025-nonogram/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
