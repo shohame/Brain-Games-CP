@@ -29,7 +29,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 021 | Sudoku | sudoku | Logic grids | complete | Fill rows, columns and 3x3 boxes with 1-9 without repeats; generate or verify unique solutions. |
 | 022 | Kakuro | kakuro | Logic grids | complete | Fill runs with distinct digits 1-9 whose sums equal clues in both directions. |
 | 023 | Arithmetic Cage Grid | arithmetic-grid | Logic grids | complete | Fill Latin-square digits so cages meet target arithmetic operations; validate unique solutions. |
-| 024 | Futoshiki | futoshiki | Logic grids | pending | Fill Latin-square numbers respecting marked less-than and greater-than relations. |
+| 024 | Futoshiki | futoshiki | Logic grids | complete | Fill Latin-square numbers respecting marked less-than and greater-than relations. |
 | 025 | Nonogram | nonogram | Logic grids | pending | Shade cells so contiguous run lengths match row and column clues. |
 | 026 | Hitori | hitori | Logic grids | pending | Shade duplicates so unshaded rows/columns have no repeats, shaded cells are nonadjacent and white area is connected. |
 | 027 | Hashiwokakero | hashiwokakero | Logic grids | pending | Join numbered islands using one or two straight bridges without crossing; all islands form a connected network. |

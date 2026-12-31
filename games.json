@@ -284,5 +284,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"024",
+    "slug":"futoshiki",
+    "title":{"en":"Futoshiki","he":"פוטושיקי"},
+    "description":{"en":"Fill a Latin grid and obey inequality signs.","he":"מלאו רשת לטינית וקיימו סימני אי-שוויון."},
+    "category":"Logic grids",
+    "path":"games/024-futoshiki/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
