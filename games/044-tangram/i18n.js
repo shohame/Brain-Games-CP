@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Tangram",rules:"Cycle each cell through the seven target regions.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"טנגרם",rules:"החליפו כל תא בין אזורי המטרה השבעה.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

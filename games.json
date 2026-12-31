@@ -504,5 +504,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"044",
+    "slug":"tangram",
+    "title":{"en":"Tangram","he":"טנגרם"},
+    "description":{"en":"Fill a target with seven colored regions.","he":"מלאו צורה בשבעה אזורים."},
+    "category":"Spatial puzzles",
+    "path":"games/044-tangram/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

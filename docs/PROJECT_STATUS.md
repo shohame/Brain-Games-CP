@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 43
+- Completed games: 44
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 81
@@ -19,8 +19,11 @@
 - Current game: none
 - Pending games: 77
 - Current game: none
-- Next action: implement game 044 (tangram).
-- Next game after bootstrap: 044 (tangram)
+- Pending games: 76
+- Current game: none
+- Next action: implement game 045 (pentomino-packing).
+- Next game after bootstrap: 045 (pentomino-packing)
+- Last test run: 2026-12-31 - game 044 validator passed, 212 unit tests passed and 90 E2E tests passed
 - Last test run: 2026-12-31 - game 043 validator passed, 208 unit tests passed and 88 E2E tests passed
 - Last test run: 2026-12-31 - game 042 validator passed, 204 unit tests passed and 86 E2E tests passed
 - Last test run: 2026-12-31 - game 041 validator passed, 200 unit tests passed and 84 E2E tests passed
@@ -31,12 +34,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
-- ID: 043
-- Phase/steps completed: game 043 implementation, tests, registry and documentation complete
-- Files under work: none (game 043 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 044
-- Test evidence: validator passed; unit 208/208 passed; E2E 88/88 passed
-- Resume action: commit and push game 043, verify the remote, then implement Tangram.
+- ID: 044
+- Phase/steps completed: game 044 implementation, tests, registry and documentation complete
+- Files under work: none (game 044 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 045
+- Test evidence: validator passed; unit 212/212 passed; E2E 90/90 passed
+- Resume action: commit and push game 044, verify the remote, then implement Pentomino Packing.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.
