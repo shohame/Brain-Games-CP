@@ -7,5 +7,6 @@ Append one entry per completed milestone or explicit WIP checkpoint. The actual 
 | 2026-12-30 | Specification v2.0 | Agent-agnostic seed prepared; no site implemented | Specification package validation only | Bootstrap on the intended repo |
 | 2026-12-31 | Specification v2.1 | Require root index.html regeneration, navigation tests and commit after each game | Specification package validation only; no site implemented | Bootstrap generator or migrate existing homepage safely |
 | 2026-12-31 | Bootstrap | Static bilingual shell, catalog generator/validator, shared storage/i18n, unit/E2E tests, CI and Pages workflows completed | `npm run validate` passed with 0 complete games; `npm test` passed 1/1; `npm run test:e2e` passed 2/2 | Commit and push bootstrap, then implement game 001 |
+| 2026-12-31 | Game 001 | Added and published Tic Tac Toe with local and computer modes | `npm run validate` passed; `npm test` passed 7/7 including 6 game/shared tests; `npm run test:e2e` passed 4/4 including local win/restart and Hebrew/mobile | Commit and push game 001, then implement game 002 |
 
 Use a concise row plus a link/path to the per-game SPEC for details. For a WIP checkpoint state clearly which tests were not run or failed. Do not overwrite history during migrations. Preserve existing records.

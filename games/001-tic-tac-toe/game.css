@@ -1,0 +1,25 @@
+.game-main { padding-bottom: 3rem; }
+.game-toolbar { display: grid; grid-template-columns: repeat(2, minmax(150px, 220px)) auto; gap: 0.75rem; align-items: end; margin: 1.25rem 0; }
+.game-toolbar .select-label { min-width: 0; }
+.board-wrap { width: min(520px, 100%); margin: 0 auto; }
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.65rem; aspect-ratio: 1; }
+.cell {
+  border: 2px solid var(--color-border);
+  border-radius: 18px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: clamp(2.8rem, 12vw, 6rem);
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+}
+.cell[data-symbol="X"] { color: #3157d5; }
+.cell[data-symbol="O"] { color: #b45309; }
+.cell:disabled { cursor: default; opacity: 1; }
+.status { min-height: 3rem; text-align: center; font-size: clamp(1.1rem, 3vw, 1.5rem); font-weight: 800; }
+.rules { max-width: 720px; margin: 1.5rem auto 0; color: var(--color-muted); text-align: center; }
+@media (max-width: 720px) {
+  .game-toolbar { grid-template-columns: 1fr 1fr; }
+  .game-toolbar button { grid-column: 1 / -1; }
+}

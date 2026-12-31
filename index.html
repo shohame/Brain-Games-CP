@@ -51,12 +51,20 @@
       </label>
       <button id="favorites-toggle" class="secondary-button" type="button" aria-pressed="false" data-i18n="favorites">Favorites</button>
     </section>
-    <p id="catalog-count" class="catalog-count">0 completed games / 0 משחקים מושלמים</p>
+    <p id="catalog-count" class="catalog-count">1 completed games / 1 משחקים מושלמים</p>
     <!-- CATALOG:START -->
-    <section class="catalog-empty" aria-label="Game catalog">
-      <h2>No games published yet</h2>
-      <p>The first game is under development. Check back soon.</p>
-      <p lang="he" dir="rtl">אין משחקים מפורסמים עדיין. המשחק הראשון בפיתוח.</p>
+    <section class="game-grid" aria-label="Game catalog">
+    <article class="game-card">
+      <a class="game-card-link" lang="en" href="./games/001-tic-tac-toe/index.html">
+        <div class="game-card-fallback" aria-hidden="true">T</div>
+        <div class="game-card-body">
+          <h2>Tic Tac Toe<span lang="he" dir="rtl"> / איקס עיגול</span></h2>
+          <p>Align three matching symbols in a row, column or diagonal.</p>
+          <p lang="he" dir="rtl">צרו שורה של שלושה סמלים תואמים אופקית, אנכית או באלכסון.</p>
+          <span class="game-card-category">Board strategy</span>
+        </div>
+      </a>
+    </article>
     </section>
     <!-- CATALOG:END -->
   </main>

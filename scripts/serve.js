@@ -10,17 +10,30 @@ const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/cs
 http.createServer((request, response) => {
   const pathname = decodeURIComponent(new URL(request.url, `http://${request.headers.host}`).pathname);
   const relative = pathname === "/" ? "index.html" : pathname.replace(/^\/+/, "");
-  const filePath = path.resolve(root, relative);
+  let filePath = path.resolve(root, relative);
   if (!filePath.startsWith(root + path.sep)) {
     response.writeHead(403).end("Forbidden");
     return;
   }
-  fs.readFile(filePath, (error, data) => {
+  fs.stat(filePath, (statError, stats) => {
+    if (!statError && stats.isDirectory()) {
+      filePath = path.join(filePath, "index.html");
+      return fs.readFile(filePath, serveFile);
+    }
+    if (statError) return serveFile(statError);
+    serveFile(null, null);
+  });
+
+  function serveFile(error, data) {
+    if (!error && data === null) {
+      fs.readFile(filePath, serveFile);
+      return;
+    }
     if (error) {
       response.writeHead(error.code === "ENOENT" ? 404 : 500).end(error.code === "ENOENT" ? "Not found" : "Server error");
       return;
     }
     response.writeHead(200, { "Content-Type": types[path.extname(filePath)] || "application/octet-stream" });
     response.end(data);
-  });
+  }
 }).listen(port, host, () => console.log(`Serving http://${host}:${port}`));

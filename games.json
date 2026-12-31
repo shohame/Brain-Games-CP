@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "001",
+    "slug": "tic-tac-toe",
+    "title": {
+      "en": "Tic Tac Toe",
+      "he": "איקס עיגול"
+    },
+    "description": {
+      "en": "Align three matching symbols in a row, column or diagonal.",
+      "he": "צרו שורה של שלושה סמלים תואמים אופקית, אנכית או באלכסון."
+    },
+    "category": "Board strategy",
+    "path": "games/001-tic-tac-toe/index.html",
+    "status": "complete",
+    "difficulty": ["easy", "medium", "hard"],
+    "modes": ["local-two-player", "computer"]
+  }
+]

@@ -11,7 +11,7 @@ const ids = new Set();
 const slugs = new Set();
 const paths = new Set();
 for (const game of games) {
-  if (!/^\\d{3}$/.test(game.id)) fail(`Invalid game id: ${game.id}`);
+  if (!/^\d{3}$/.test(game.id)) fail(`Invalid game id: ${game.id}`);
   if (ids.has(game.id)) fail(`Duplicate id: ${game.id}`);
   if (slugs.has(game.slug)) fail(`Duplicate slug: ${game.slug}`);
   if (paths.has(game.path)) fail(`Duplicate path: ${game.path}`);
