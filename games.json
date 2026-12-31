@@ -691,5 +691,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"061",
+    "slug":"code-breaking",
+    "title":{"en":"Code Breaking","he":"פיצוח קוד"},
+    "description":{"en":"Guess a hidden four-digit code using exact and misplaced feedback.","he":"נחשו קוד בן ארבע ספרות בעזרת מיקומים מדויקים ושגויים."},
+    "category":"Math and deduction",
+    "path":"games/061-code-breaking/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

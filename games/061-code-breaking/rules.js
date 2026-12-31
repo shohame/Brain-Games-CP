@@ -1,0 +1,4 @@
+export const SECRET=[1,2,3,4];
+export function createInitialState(){return{guesses:[],outcome:null,winner:null}}
+export function evaluateGuess(secret,guess){if(guess.length!==4)throw new RangeError("Guess must have four digits");const exact=guess.reduce((n,v,i)=>n+(v===secret[i]?1:0),0);let remaining=[];for(let i=0;i<4;i++)if(guess[i]!==secret[i])remaining.push(secret[i]);let misplaced=0;const used=new Set();for(let i=0;i<4;i++)if(guess[i]!==secret[i]&&!used.has(i)){const pos=remaining.indexOf(guess[i]);if(pos>=0){misplaced++;remaining.splice(pos,1)}}return{exact,misplaced}}
+export function applyGuess(state,guess){if(state.outcome)throw new Error("Game over");const feedback=evaluateGuess(SECRET,guess);const guesses=[...state.guesses,{guess,feedback}];const outcome=feedback.exact===4?"win":guesses.length>=10?"draw":null;return{guesses,outcome,winner:outcome==="win"?"player":null}}
