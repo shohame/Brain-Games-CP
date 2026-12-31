@@ -34,7 +34,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 026 | Hitori | hitori | Logic grids | complete | Shade duplicates so unshaded rows/columns have no repeats, shaded cells are nonadjacent and white area is connected. |
 | 027 | Hashiwokakero | hashiwokakero | Logic grids | complete | Join numbered islands using one or two straight bridges without crossing; all islands form a connected network. |
 | 028 | Nurikabe | nurikabe | Logic grids | complete | Shade a connected river with no 2x2 black block; white islands contain one clue and its specified area. |
-| 029 | Slitherlink | slitherlink | Logic grids | pending | Form a single closed loop along grid edges; each number states adjacent loop-edge count. |
+| 029 | Slitherlink | slitherlink | Logic grids | complete | Form a single closed loop along grid edges; each number states adjacent loop-edge count. |
 | 030 | Akari | akari | Logic grids | pending | Place lamps in white squares, light all white cells, obey numbered walls and avoid lamps illuminating each other. |
 | 031 | Tents and Trees | tents-and-trees | Logic grids | pending | Pair each tree with one orthogonal tent, tents never touch including diagonally, obey row and column counts. |
 | 032 | Skyscrapers | skyscrapers | Logic grids | pending | Fill Latin-square heights to satisfy the numbers of visible buildings from each edge. |

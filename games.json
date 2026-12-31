@@ -339,5 +339,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"029",
+    "slug":"slitherlink",
+    "title":{"en":"Slitherlink","he":"Slitherlink"},
+    "description":{"en":"Form a closed loop matching adjacent clues.","he":"צרו לולאה סגורה לפי רמזי תאים."},
+    "category":"Logic grids",
+    "path":"games/029-slitherlink/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

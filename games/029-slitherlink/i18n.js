@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Slitherlink",rules:"Toggle border cells to form a closed loop.",restart:"Restart",solved:"Loop solved!",home:"All games"},he:{title:"Slitherlink",rules:"החליפו תאי גבול כדי ליצור לולאה סגורה.",restart:"התחלה מחדש",solved:"הלולאה נפתרה!",home:"כל המשחקים"}};
