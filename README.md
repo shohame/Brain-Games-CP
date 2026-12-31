@@ -29,6 +29,28 @@ No special initialization prompt is required. If a tool does not discover reposi
 
 ## Running the implemented project
 
-This package contains specifications only, not a playable site. Bootstrap will create the static site, shared modules, local server script, test tooling and Pages configuration. After bootstrap use the documented npm commands, including `npm ci`, `npm run serve`, `npm run build:catalog`, `npm run validate`, `npm test` and `npm run test:e2e`. The production site needs only static hosting.
+## Setup
+
+The project uses Node.js 24 and pinned npm development dependencies.
+
+```sh
+npm ci
+npx playwright install chromium
+npm run serve
+```
+
+Open `http://127.0.0.1:4173`. Set `HOST` or `PORT` to override the server defaults.
+
+Available commands:
+
+```sh
+npm run build:catalog
+npm run validate
+npm test
+npm run test:e2e
+npm run check
+```
+
+The production site needs only static hosting. GitHub Pages deployment is configured separately in `.github/workflows/pages.yml`.
 
 The project does not depend on Copilot, Antigravity or any other AI tool at runtime. Session length, tool availability, permissions and quota are controlled outside the project; a hard cutoff can interrupt the current game.

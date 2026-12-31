@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17233c">
+  <title>Brain Games 100+</title>
+  <link rel="stylesheet" href="./shared/css/tokens.css">
+  <link rel="stylesheet" href="./shared/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Brain Games 100+ home">
+      <span class="brand-mark" aria-hidden="true">BG</span>
+      <span><strong>Brain Games</strong><small>100+</small></span>
+    </a>
+    <nav class="site-actions" aria-label="Site settings">
+      <label class="select-label" for="language-select">
+        <span data-i18n="language">Language</span>
+        <select id="language-select" data-setting="language">
+          <option value="en">English</option>
+          <option value="he">עברית</option>
+        </select>
+      </label>
+      <label class="select-label" for="theme-select">
+        <span data-i18n="theme">Theme</span>
+        <select id="theme-select" data-setting="theme">
+          <option value="system" data-i18n="themeSystem">System</option>
+          <option value="light" data-i18n="themeLight">Light</option>
+          <option value="dark" data-i18n="themeDark">Dark</option>
+        </select>
+      </label>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow" data-i18n="eyebrow">Classic thinking games</p>
+      <h1 data-i18n="title">Choose a brain workout</h1>
+      <p data-i18n="intro">Play original, accessible strategy and logic games in English or Hebrew.</p>
+    </section>
+    <section class="catalog-tools" aria-label="Catalog controls">
+      <label class="search-label">
+        <span data-i18n="search">Search</span>
+        <input id="game-search" type="search" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="Search games">
+      </label>
+      <label class="select-label">
+        <span data-i18n="category">Category</span>
+        <select id="category-filter">
+          <option value="all" data-i18n="allCategories">All categories</option>
+        </select>
+      </label>
+      <button id="favorites-toggle" class="secondary-button" type="button" aria-pressed="false" data-i18n="favorites">Favorites</button>
+    </section>
+    <p id="catalog-count" class="catalog-count">0 completed games / 0 משחקים מושלמים</p>
+    <!-- CATALOG:START -->
+    <section class="catalog-empty" aria-label="Game catalog">
+      <h2>No games published yet</h2>
+      <p>The first game is under development. Check back soon.</p>
+      <p lang="he" dir="rtl">אין משחקים מפורסמים עדיין. המשחק הראשון בפיתוח.</p>
+    </section>
+    <!-- CATALOG:END -->
+  </main>
+  <footer>
+    <p>Brain Games 100+</p>
+  </footer>
+  <script type="module" src="./shared/js/site.js"></script>
+</body>
+</html>
