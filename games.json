@@ -438,5 +438,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"038",
+    "slug":"heyawake",
+    "title":{"en":"Heyawake","he":"היוואקה"},
+    "description":{"en":"Shade fixed-room puzzle cells to match the solution.","he":"צללו תאי לוח חדרים לפי החוק."},
+    "category":"Logic grids",
+    "path":"games/038-heyawake/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

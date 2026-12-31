@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Heyawake",rules:"Shade fixed-room puzzle cells to match the solution.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"היוואקה",rules:"צללו את תאי חדרי החידה כדי להתאים לפתרון.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};
