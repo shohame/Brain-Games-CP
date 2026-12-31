@@ -218,5 +218,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"018",
+    "slug":"fox-and-geese",
+    "title":{"en":"Fox and Geese","he":"שועל ואווזים"},
+    "description":{"en":"Herd geese or jump as the fox.","he":"רעו את האווזים או קפצו בתור השועל."},
+    "category":"Board strategy",
+    "path":"games/018-fox-and-geese/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
