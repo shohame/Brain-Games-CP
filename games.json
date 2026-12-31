@@ -746,5 +746,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"066",
+    "slug":"magic-square",
+    "title":{"en":"Magic Square","he":"ריבוע קסם"},
+    "description":{"en":"Place distinct numbers so rows, columns and both main diagonals have equal sum.","he":"שיבצו מספרים שונים כך שכל שורה, עמודה ושני האלכסונים הראשיים שווים."},
+    "category":"Math and deduction",
+    "path":"games/066-magic-square/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
