@@ -735,5 +735,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"065",
+    "slug":"cryptarithm",
+    "title":{"en":"Cryptarithm","he":"קריפטאריתמטיקה"},
+    "description":{"en":"Assign distinct digits to letters in an arithmetic equation without leading zero.","he":"שייכו ספרות שונות לאותיות במשוואה חשבונית ומנעו אפס מוביל."},
+    "category":"Math and deduction",
+    "path":"games/065-cryptarithm/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

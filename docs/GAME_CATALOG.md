@@ -70,7 +70,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 062 | Bulls and Cows | bulls-and-cows | Math and deduction | complete | Guess secret distinct-digit number using exact matches and misplaced-digit clues. |
 | 063 | Twenty Four Game | twenty-four | Math and deduction | complete | Combine four supplied numbers with arithmetic operations to reach 24, using each once. |
 | 064 | Target Numbers | countdown-numbers | Math and deduction | complete | Use subset of given numbers and permitted integer arithmetic to hit or approach a target. |
-| 065 | Cryptarithm | cryptarithm | Math and deduction | pending | Assign distinct digits to letters in an arithmetic equation; disallow leading zero. |
+| 065 | Cryptarithm | cryptarithm | Math and deduction | complete | Assign distinct digits to letters in an arithmetic equation; disallow leading zero. |
 | 066 | Magic Square | magic-square | Math and deduction | pending | Place distinct numbers so rows, columns and both main diagonals have equal sum. |
 | 067 | Number Pyramid | number-pyramid | Math and deduction | pending | Fill missing values using adjacent-sum or stated arithmetic relationship across rows. |
 | 068 | Water Jug Puzzle | water-jugs | Math and deduction | pending | Pour, fill and empty two or more fixed-capacity jugs to measure the target volume. |
