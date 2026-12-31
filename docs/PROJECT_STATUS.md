@@ -6,11 +6,10 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 79
-- In-progress games: 0
+- Completed games: 80
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 41
+- Pending games: 40
 - Current game: none
 - Pending games: 80
 - Current game: none
@@ -56,7 +55,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 080 (game-of-fifteen)
+- Next game after bootstrap: 081 (memory-pairs)
+- Last test run: 2026-12-31 - game 080 validator passed, 393 unit tests passed and 162/162 E2E tests passed
 - Last test run: 2026-12-31 - game 079 validator passed, 389 unit tests passed and 160/160 E2E tests passed
 - Last test run: 2026-12-31 - game 078 validator passed, 384 unit tests passed and 158/158 E2E tests passed
 - Last test run: 2026-12-31 - game 077 validator passed, 379 unit tests passed and 156/156 E2E tests passed
@@ -95,9 +95,11 @@
 
 ## Current work
 - ID: none
-- Phase/steps completed: game 079 implementation, tests, registry and documentation complete
-- Files under work: none (game 079 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 080
+- Phase/steps completed: game 080 implementation, tests, registry and documentation complete
+- Files under work: none (game 080 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 081
+- Test evidence: validator passed; unit 393/393 passed; E2E 162/162 passed
+- Resume action: commit and push game 080, verify the remote, then implement Memory Pairs.
 - Test evidence: validator passed; unit 389/389 passed; E2E 160/160 passed
 - Resume action: commit and push game 079, verify the remote, then implement Game of Fifteen.
 - Test evidence: validator passed; unit 384/384 passed; E2E 158/158 passed

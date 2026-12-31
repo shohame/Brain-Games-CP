@@ -900,5 +900,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player"]
+  },
+  {
+    "id":"080",
+    "slug":"game-of-fifteen",
+    "title":{"en":"Game of Fifteen","he":"משחק שלוש עשרה"},
+    "description":{"en":"Draft numbers 1–9 alternately and form a triple totaling 15.","he":"בחרו מספרים 1–9 לסירוגין וצרו שלישייה שסכומה 15."},
+    "category":"Math and deduction",
+    "path":"games/080-game-of-fifteen/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player"]
   }
 ]
