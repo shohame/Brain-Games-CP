@@ -911,5 +911,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player"]
+  },
+  {
+    "id":"081",
+    "slug":"memory-pairs",
+    "title":{"en":"Memory Pairs","he":"זוגות זיכרון"},
+    "description":{"en":"Flip hidden cards and collect matching pairs in a fixed 4x4 board.","he":"הפכו קלפים מוסתרים ואספו זוגות תואמים על לוח 4x4."},
+    "category":"Cards and memory",
+    "path":"games/081-memory-pairs/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

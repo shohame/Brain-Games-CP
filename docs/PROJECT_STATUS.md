@@ -6,10 +6,11 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 80
+- Completed games: 81
+- In-progress games: 0
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 40
+- Pending games: 39
 - Current game: none
 - Pending games: 80
 - Current game: none
@@ -55,7 +56,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 081 (memory-pairs)
+- Next game after bootstrap: 082 (sequence-repeat)
+- Last test run: 2026-12-31 - game 081 validator passed, 398 unit tests passed and 164/164 E2E tests passed
 - Last test run: 2026-12-31 - game 080 validator passed, 393 unit tests passed and 162/162 E2E tests passed
 - Last test run: 2026-12-31 - game 079 validator passed, 389 unit tests passed and 160/160 E2E tests passed
 - Last test run: 2026-12-31 - game 078 validator passed, 384 unit tests passed and 158/158 E2E tests passed
@@ -95,7 +97,11 @@
 
 ## Current work
 - ID: none
-- Phase/steps completed: game 080 implementation, tests, registry and documentation complete
+- Phase/steps completed: game 081 implementation, tests, registry and documentation complete
+- Files under work: none (game 081 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 082
+- Test evidence: validator passed; unit 398/398 passed; E2E 164/164 passed
+- Resume action: commit and push game 081, verify the remote, then implement Sequence Repeat.
 - Files under work: none (game 080 milestone ready to commit)
 - Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 081
 - Test evidence: validator passed; unit 393/393 passed; E2E 162/162 passed
