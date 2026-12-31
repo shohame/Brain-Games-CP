@@ -1,0 +1,2 @@
+export function createInitialState(){return{grid:[2,2,4,0,0,0,0,0,0,0,0,0,0,0,0,0],score:0,outcome:null}}
+export function moveLeft(state){const grid=Array(16).fill(0);for(let r=0;r<4;r++){const row=state.grid.slice(r*4,r*4+4).filter(v=>v);for(let i=0;i<row.length-1;i++)if(row[i]===row[i+1]){row[i]*=2;row.splice(i+1,1)}for(let c=0;c<row.length;c++)grid[r*4+c]=row[c]}const outcome=grid.includes(2048)? "win":null;return{grid,score:state.score+grid.reduce((n,v)=>n+v,0),outcome}}

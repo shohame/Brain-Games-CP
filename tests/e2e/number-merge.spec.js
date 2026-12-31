@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("moves left",async({page})=>{await page.goto("/games/102-number-merge/");await page.click("#left");await expect(page.locator("#grid span").nth(0)).toHaveText("4")});

@@ -107,7 +107,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 099 | Word Search | word-search | Cards and memory | complete | Find hidden listed words in a fixed grid with localized directions. | Find hidden listed words on generated grid including localized directions and keyboard/touch. |
 | 100 | Crossword Mini | mini-crossword | Cards and memory | complete | Solve intersecting words from a locally authored bilingual fixed mini-crossword. | Solve intersecting word clues from original layouts and locally authored bilingual content. |
 | 101 | Minesweeper | minesweeper | Additional classics | complete | Reveal safe 5x5 cells using neighbor counts with a fixed mine layout. | Reveal cells and infer hidden mines from neighbor counts; safe first action and documented solvability mode. |
-| 102 | Number Merge | number-merge | Additional classics | pending | Slide grid tiles, combine equal values, spawn new tiles and reach target; implement original visual design. |
+| 102 | Number Merge | number-merge | Additional classics | complete | Slide and merge equal tiles toward 2048 in an original board. | Slide grid tiles, combine equal values, spawn new tiles and reach target; implement original visual design. |
 | 103 | SameGame | samegame | Additional classics | pending | Remove connected groups of equal symbols, apply gravity and column compaction; score remaining tiles. |
 | 104 | Flood Fill | flood-fill | Additional classics | pending | Change owned region color to absorb matching neighboring cells within move budget. |
 | 105 | Word Grid | word-grid | Additional classics | pending | Find valid adjacent-letter paths without reusing cells; local word bank and original visual style. |
