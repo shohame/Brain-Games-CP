@@ -1,0 +1,1 @@
+body{text-align:center}.grid{display:grid;grid-template-columns:repeat(3,64px);justify-content:center;gap:.35rem;margin:1.25rem}.grid button{height:64px}

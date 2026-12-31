@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("finds CAT",async({page})=>{await page.goto("/games/105-word-grid/");for(let i=0;i<3;i++)await page.locator("#grid button").nth(i).click();await expect(page.locator("#status")).toHaveText("CAT found!")});

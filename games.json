@@ -1175,5 +1175,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"105",
+    "slug":"word-grid",
+    "title":{"en":"Word Grid","he":"רשת מילים"},
+    "description":{"en":"Find CAT by selecting adjacent letters without reuse.","he":"מצאו את CAT על ידי בחירת אותיות סמוכות ללא חזרה."},
+    "category":"Additional classics",
+    "path":"games/105-word-grid/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
