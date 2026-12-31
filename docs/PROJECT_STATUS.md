@@ -6,11 +6,12 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 70
+- Completed games: 71
+- In-progress games: 0
 - In-progress games: 0
 - In-progress games: 0
 - Blocked games: 0
-- Pending games: 50
+- Pending games: 49
 - Current game: none
 - Pending games: 80
 - Current game: none
@@ -56,7 +57,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 071 (jealous-couples-crossing)
+- Next game after bootstrap: 072 (counterfeit-coin)
+- Last test run: 2026-12-31 - game 071 validator passed, 343 unit tests passed and 144/144 E2E tests passed
 - Last test run: 2026-12-31 - game 070 validator passed, 336 unit tests passed and 142/142 E2E tests passed
 - Last test run: 2026-12-31 - game 060 validator passed, 275 unit tests passed and 122 E2E tests passed
 - Last test run: 2026-12-31 - game 059 validator passed, 271 unit tests passed and 120 E2E tests passed
@@ -86,11 +88,11 @@
 
 ## Current work
 - ID: none
-- Phase/steps completed: game 070 implementation, tests, registry and documentation complete
-- Files under work: none (game 070 milestone ready to commit)
-- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 071
-- Test evidence: validator passed; unit 336/336 passed; E2E 142/142 passed
-- Resume action: commit and push game 070, verify the remote, then implement Jealous Couples Crossing.
+- Phase/steps completed: game 071 implementation, tests, registry and documentation complete
+- Files under work: none (game 071 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 072
+- Test evidence: validator passed; unit 343/343 passed; E2E 144/144 passed
+- Resume action: commit and push game 071, verify the remote, then implement Counterfeit Coin.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.

@@ -801,5 +801,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"071",
+    "slug":"jealous-couples-crossing",
+    "title":{"en":"Jealous Couples Crossing","he":"חציית זוגות קנאים"},
+    "description":{"en":"Ferry three couples without leaving anyone with another partner absent.","he":"העבירו שלושה זוגות בלי להשאיר אדם עם בן/בת זוג של אחר כאשר בן/בת הזוג שלו נעדר."},
+    "category":"Math and deduction",
+    "path":"games/071-jealous-couples-crossing/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
