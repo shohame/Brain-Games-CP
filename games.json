@@ -185,5 +185,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["local-two-player","computer"]
+  },
+  {
+    "id":"015",
+    "slug":"kalah",
+    "title":{"en":"Kalah","he":"קלה"},
+    "description":{"en":"Sow seeds, earn extra turns and capture opposite pits.","he":"פזרו זרעים, קבלו תורים נוספים ולכדו חורים מנוגדים."},
+    "category":"Board strategy",
+    "path":"games/015-kalah/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["local-two-player","computer"]
   }
 ]
