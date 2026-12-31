@@ -1,0 +1,1 @@
+body{text-align:center}.grid{display:grid;grid-template-columns:repeat(4,64px);justify-content:center;gap:.35rem}.grid span{height:64px;border:1px solid var(--color-border)}#colors{display:flex;justify-content:center;gap:.5rem;margin:1rem}

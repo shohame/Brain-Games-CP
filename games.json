@@ -1164,5 +1164,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"104",
+    "slug":"flood-fill",
+    "title":{"en":"Flood Fill","he":"Flood Fill"},
+    "description":{"en":"Change the owned region color to absorb neighbors within a move budget.","he":"שנו את צבע האזור המשויך כדי לספוג שכנים בתקציב מהלכים."},
+    "category":"Additional classics",
+    "path":"games/104-flood-fill/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

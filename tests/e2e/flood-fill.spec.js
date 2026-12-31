@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("fills region",async({page})=>{await page.goto("/games/104-flood-fill/");await page.locator("#colors button").nth(1).click();await expect(page.locator("#grid span")).toHaveCount(16)});

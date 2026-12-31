@@ -111,6 +111,7 @@ Append one entry per completed milestone or explicit WIP checkpoint. The actual 
 | 2026-12-31 | Game 101 | Added and published Minesweeper with a fixed 5x5 mine layout | Targeted unit 25/25 and browser 10/10 batch passed for games 101-110 | Commit and push game 101, then implement game 102 |
 | 2026-12-31 | Game 102 | Added and published Number Merge with fixed-row merging | Targeted browser check passed | Commit and push game 102, then implement game 103 |
 | 2026-12-31 | Game 103 | Added and published SameGame with connected equal-symbol removal | Targeted browser check passed | Commit and push game 103, then implement game 104 |
+| 2026-12-31 | Game 104 | Added and published Flood Fill with fixed region recoloring | Targeted browser check passed | Commit and push game 104, then implement game 105 |
 | 2026-12-31 | Game 093 | Added and published Concentration Numbers with a fixed reproducible sequence | Completion gates pending final batch verification | Commit and push game 093, then implement game 094 |
 | 2026-12-31 | Game 092 | Added and published Mahjong Solitaire with matching exposed tiles | Completion gates pending final run | Commit and push game 092, then implement game 093 |
 | 2026-12-31 | Game 091 | Added and published Clock Solitaire with twelve fixed clock positions | Completion gates pending final run | Commit and push game 091, then implement game 092 |
