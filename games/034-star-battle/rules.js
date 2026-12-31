@@ -1,0 +1,4 @@
+export const SIZE=6,SOLUTION=new Set([0,9,17,19,28,32]);
+export function createInitialState(){return{stars:Array(36).fill(false),outcome:null,winner:null}}
+export function toggleStar(state,index){if(!Number.isInteger(index)||index<0||index>=36)throw new RangeError("Invalid cell");const stars=state.stars.slice();stars[index]=!stars[index];let valid=true;for(let i=0;i<36;i++)if(stars[i]){const r=Math.floor(i/6),c=i%6;for(let rr=r-1;rr<=r+1;rr++)for(let cc=c-1;cc<=c+1;cc++){if(rr===r&&cc===c)continue;if(rr>=0&&rr<6&&cc>=0&&cc<6&&stars[rr*6+cc])valid=false}}const solved=valid&&stars.every((v,i)=>SOLUTION.has(i)?v:!v);return{stars,outcome:solved?"win":null,winner:solved?"player":null}}
+export function evaluateState(state){return state.stars.every((v,i)=>SOLUTION.has(i)?v:!v)?{outcome:"win",winner:"player"}:{outcome:null,winner:null}}

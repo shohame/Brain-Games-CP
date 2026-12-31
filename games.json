@@ -394,5 +394,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"034",
+    "slug":"star-battle",
+    "title":{"en":"Star Battle","he":"קרב כוכבים"},
+    "description":{"en":"Place stars without touching in rows, columns or regions.","he":"הציבו כוכבים בלי מגע בשורות, עמודות או אזורים."},
+    "category":"Logic grids",
+    "path":"games/034-star-battle/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

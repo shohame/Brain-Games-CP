@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Star Battle",rules:"Place stars in rows and columns without touching diagonally or orthogonally.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"קרב כוכבים",rules:"הציבו כוכבים בשורות ועמודות בלי לגעת אנכית, אופקית או באלכסון.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};
