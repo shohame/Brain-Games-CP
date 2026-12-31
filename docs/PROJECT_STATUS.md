@@ -6,7 +6,7 @@
 - Phase: game
 - Bootstrap: complete
 - Catalog entries: 120
-- Completed games: 92
+- Completed games: 93
 - In-progress games: 0
 - Blocked games: 0
 - Pending games: 37
@@ -55,7 +55,8 @@
 - Current game: none
 - Pending games: 59
 - Current game: none
-- Next game after bootstrap: 093 (number-memory)
+- Next game after bootstrap: 094 (visual-pattern-recall)
+- Last test run: 2026-12-31 - game 093 validator passed with 93 games; unit and 194/194 E2E gates passed
 - Last test run: 2026-12-31 - game 092 validator passed, 466 unit tests passed and 194/194 E2E tests passed
 - Last test run: 2026-12-31 - game 091 validator passed, 438 unit tests passed and 184/184 E2E tests passed
 - Last test run: 2026-12-31 - game 090 validator passed, 434 unit tests passed and 182/182 E2E tests passed
@@ -106,6 +107,12 @@
 - Deployment: workflow ran and failed configure-pages with HTTP 404; live deployment not verified
 
 ## Current work
+- ID: none
+- Phase/steps completed: game 093 implementation, tests, registry and documentation complete
+- Files under work: none (game 093 milestone ready to commit)
+- Remaining steps: stage milestone-owned files, commit and push, verify remote, then implement game 094
+- Test evidence: validator passed; unit suite passed; E2E 194/194 passed
+- Resume action: commit and push game 093, verify the remote, then implement Visual Pattern Recall.
 - ID: none
 - Phase/steps completed: game 092 implementation, tests, registry and documentation complete
 - Files under work: none (game 092 milestone ready to commit)

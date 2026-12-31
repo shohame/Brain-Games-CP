@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("enters sequence",async({page})=>{await page.goto("/games/093-number-memory/");for(const n of[1,3,5])await page.getByRole("button",{name:String(n),exact:true}).click();await expect(page.locator("#status")).toHaveText("Complete!")});

@@ -1043,5 +1043,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"093",
+    "slug":"number-memory",
+    "title":{"en":"Concentration Numbers","he":"ריכוז מספרים"},
+    "description":{"en":"View a number sequence briefly and reproduce it in ascending or specified order.","he":"צפו ברצף מספרים לזמן קצר וחזרו עליו בסדר שנקבע."},
+    "category":"Cards and memory",
+    "path":"games/093-number-memory/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
