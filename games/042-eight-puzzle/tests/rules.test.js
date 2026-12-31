@@ -1,0 +1,7 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {createInitialState,getLegalActions,applyAction,evaluateState}from"../rules.js";
+test("initial reachable scramble",()=>{const s=createInitialState();assert.equal(s.board[7],0);assert(getLegalActions(s).includes(8))});
+test("adjacent move",()=>{const s=createInitialState();const n=applyAction(s,8);assert.equal(n.board[8],0);assert.equal(n.board[7],8)});
+test("fixed scramble solves in one move",()=>{const s=createInitialState();const n=applyAction(s,8);assert.deepEqual(evaluateState(n),{outcome:"win",winner:"player"})});
+test("illegal move rejected",()=>{const s=createInitialState();assert.throws(()=>applyAction(s,0),/Illegal move/)});

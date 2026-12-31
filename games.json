@@ -482,5 +482,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"042",
+    "slug":"eight-puzzle",
+    "title":{"en":"Eight Puzzle","he":"חידת שמונה"},
+    "description":{"en":"Slide numbered tiles into order in a 3x3 board.","he":"הזיזו אריחים ממוספרים בסדר בלוח 3x3."},
+    "category":"Spatial puzzles",
+    "path":"games/042-eight-puzzle/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

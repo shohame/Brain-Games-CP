@@ -47,7 +47,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 039 | Yajilin | yajilin | Logic grids | complete | Shade cells matching arrow counts and draw one loop through all other available cells; black cells nonadjacent. |
 | 040 | Kurodoko | kurodoko | Logic grids | complete | Shade nonadjacent cells so each clue counts visible white cells including itself; white cells connected. |
 | 041 | Fifteen Puzzle | fifteen-puzzle | Spatial puzzles | complete | Slide numbered tiles on 4x4 board into order using the blank; generate only reachable states. |
-| 042 | Eight Puzzle | eight-puzzle | Spatial puzzles | pending | Solve the 3x3 sliding variant with move-optimal challenges; count related variant separately from distinct mechanics. |
+| 042 | Eight Puzzle | eight-puzzle | Spatial puzzles | complete | Solve the 3x3 sliding variant with move-optimal challenges; count related variant separately from distinct mechanics. |
 | 043 | Sokoban | sokoban | Spatial puzzles | pending | Push crates to goals, never pull or push multiple crates; generate original solvable levels. |
 | 044 | Tangram | tangram | Spatial puzzles | pending | Manipulate seven geometric pieces to fill target silhouettes without overlaps; original targets. |
 | 045 | Pentomino Packing | pentomino-packing | Spatial puzzles | pending | Rotate/reflect five-cell shapes to tile target region exactly with no overlap. |
