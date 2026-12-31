@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("solves crossword",async({page})=>{await page.goto("/games/100-mini-crossword/");const inputs=page.locator("#answers input");await inputs.nth(0).fill("CAT");await inputs.nth(1).fill("TEA");await inputs.nth(2).fill("EAR");await page.click("#submit");await expect(page.locator("#status")).toHaveText("Crossword complete!")});

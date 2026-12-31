@@ -1120,5 +1120,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"100",
+    "slug":"mini-crossword",
+    "title":{"en":"Crossword Mini","he":"תשבץ מיניאטורי"},
+    "description":{"en":"Solve a fixed mini crossword with locally authored bilingual clues.","he":"פתרו תשבץ מיניאטורי קבוע עם רמזים מקוריים דו־לשוניים."},
+    "category":"Cards and memory",
+    "path":"games/100-mini-crossword/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

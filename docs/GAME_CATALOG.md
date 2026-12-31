@@ -105,7 +105,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 097 | Anagrams | anagrams | Cards and memory | complete | Rearrange letters into valid target words from a fixed word bank. | Rearrange letters into valid target words from an original or licensed word bank. |
 | 098 | Hangman | hangman | Cards and memory | complete | Guess letters of a hidden word before mistakes run out. | Guess letters of a hidden word before mistakes run out; use neutral educational visuals. |
 | 099 | Word Search | word-search | Cards and memory | complete | Find hidden listed words in a fixed grid with localized directions. | Find hidden listed words on generated grid including localized directions and keyboard/touch. |
-| 100 | Crossword Mini | mini-crossword | Cards and memory | pending | Solve intersecting word clues from original layouts and locally authored bilingual content. |
+| 100 | Crossword Mini | mini-crossword | Cards and memory | complete | Solve intersecting words from a locally authored bilingual fixed mini-crossword. | Solve intersecting word clues from original layouts and locally authored bilingual content. |
 | 101 | Minesweeper | minesweeper | Additional classics | pending | Reveal cells and infer hidden mines from neighbor counts; safe first action and documented solvability mode. |
 | 102 | Number Merge | number-merge | Additional classics | pending | Slide grid tiles, combine equal values, spawn new tiles and reach target; implement original visual design. |
 | 103 | SameGame | samegame | Additional classics | pending | Remove connected groups of equal symbols, apply gravity and column compaction; score remaining tiles. |
