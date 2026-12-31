@@ -11,7 +11,7 @@
 - Blocked games: 0
 - Pending games: 119
 - Current game: none
-- Next action: commit/push game 001, verify remote, then begin game 002.
+- Next action: owner enables Pages for GitHub Actions, then verify deployment and resume game 002.
 - Next game after bootstrap: 002 (connect-four)
 - Last test run: 2026-12-31 - validator passed, 1 unit test passed, 2 E2E tests passed
 - Optional artwork backlog: none yet (not a release blocker)
@@ -24,7 +24,7 @@
 - Files under work: none (game 001 milestone ready to commit)
 - Remaining steps: commit and push game 001
 - Test evidence: validator passed; unit 7/7 passed; E2E 4/4 passed
-- Resume action: commit/push game 001, verify remote, then implement game 002.
+- Resume action: owner enables Pages for Actions, verify live deployment, then implement game 002.
 
 ## State definitions
 Catalog status values: pending, in_progress, blocked, complete. Complete means implementation, documentation and acceptance tests passed in this tree, not necessarily pushed or deployed. At most one in-progress or blocked game at a time. Counts and next ID must match GAME_CATALOG.md, and complete IDs must match games.json and the generated root index.html once the registry exists. Mark blocked only for a concrete unresolved blocker and include a resolution action. No implicit skips.
