@@ -1109,5 +1109,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"099",
+    "slug":"word-search",
+    "title":{"en":"Word Search","he":"חפש את המילה"},
+    "description":{"en":"Find CAT, DOG and BIRD in the fixed word grid.","he":"מצאו CAT, DOG ו-BIRD ברשת המילים הקבועה."},
+    "category":"Cards and memory",
+    "path":"games/099-word-search/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]

@@ -106,6 +106,7 @@ Append one entry per completed milestone or explicit WIP checkpoint. The actual 
 | 2026-12-31 | Game 096 | Added and published Word Ladder with a fixed CAT-COT-DOT ladder | Targeted unit/browser checks passed | Commit and push game 096, then implement game 097 |
 | 2026-12-31 | Game 097 | Added and published Anagrams with a fixed SILENT-to-LISTEN puzzle | Targeted unit/browser checks passed | Commit and push game 097, then implement game 098 |
 | 2026-12-31 | Game 098 | Added and published Hangman with a fixed CAT word and mistake limit | Targeted unit/browser checks passed | Commit and push game 098, then implement game 099 |
+| 2026-12-31 | Game 099 | Added and published Word Search with a fixed 10-letter grid | Targeted unit/browser checks passed | Commit and push game 099, then implement game 100 |
 | 2026-12-31 | Game 093 | Added and published Concentration Numbers with a fixed reproducible sequence | Completion gates pending final batch verification | Commit and push game 093, then implement game 094 |
 | 2026-12-31 | Game 092 | Added and published Mahjong Solitaire with matching exposed tiles | Completion gates pending final run | Commit and push game 092, then implement game 093 |
 | 2026-12-31 | Game 091 | Added and published Clock Solitaire with twelve fixed clock positions | Completion gates pending final run | Commit and push game 091, then implement game 092 |
