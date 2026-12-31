@@ -113,6 +113,7 @@ Append one entry per completed milestone or explicit WIP checkpoint. The actual 
 | 2026-12-31 | Game 103 | Added and published SameGame with connected equal-symbol removal | Targeted browser check passed | Commit and push game 103, then implement game 104 |
 | 2026-12-31 | Game 104 | Added and published Flood Fill with fixed region recoloring | Targeted browser check passed | Commit and push game 104, then implement game 105 |
 | 2026-12-31 | Game 105 | Added and published Word Grid with a fixed CAT path | Targeted browser check passed | Commit and push game 105, then implement game 106 |
+| 2026-12-31 | Game 106 | Added and published Battleship Logic with a fixed row-one ship | Targeted unit/browser checks passed | Commit and push game 106, then implement game 107 |
 | 2026-12-31 | Game 093 | Added and published Concentration Numbers with a fixed reproducible sequence | Completion gates pending final batch verification | Commit and push game 093, then implement game 094 |
 | 2026-12-31 | Game 092 | Added and published Mahjong Solitaire with matching exposed tiles | Completion gates pending final run | Commit and push game 092, then implement game 093 |
 | 2026-12-31 | Game 091 | Added and published Clock Solitaire with twelve fixed clock positions | Completion gates pending final run | Commit and push game 091, then implement game 092 |

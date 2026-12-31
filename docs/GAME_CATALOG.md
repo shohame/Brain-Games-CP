@@ -111,7 +111,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 103 | SameGame | samegame | Additional classics | complete | Remove connected equal-symbol groups with gravity and compaction. | Remove connected groups of equal symbols, apply gravity and column compaction; score remaining tiles. |
 | 104 | Flood Fill | flood-fill | Additional classics | complete | Change owned region color to absorb matching neighbors within move budget. | Change owned region color to absorb matching neighboring cells within move budget. |
 | 105 | Word Grid | word-grid | Additional classics | complete | Find valid adjacent-letter paths in a fixed grid with a local word bank. | Find valid adjacent-letter paths without reusing cells; local word bank and original visual style. |
-| 106 | Battleship Logic | battleship-logic | Additional classics | pending | Deduce non-touching ship positions from row/column counts and cell clues, not blind shooting. |
+| 106 | Battleship Logic | battleship-logic | Additional classics | complete | Deduce a fixed non-touching ship layout from row/column clues. | Deduce non-touching ship positions from row/column counts and cell clues, not blind shooting. |
 | 107 | Black Box Deduction | black-box | Additional classics | pending | Infer hidden atom locations from rays entering/exiting grid, including reflection and absorption. |
 | 108 | Einstein Logic Puzzle | einstein-logic | Additional classics | pending | Match entities across categories using clues; generate original valid uniquely solvable instances. |
 | 109 | Hidato | hidato | Additional classics | pending | Place consecutive numbers so successive cells touch orthogonally or diagonally. |

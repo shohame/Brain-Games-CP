@@ -1,0 +1,1 @@
+import{test,expect}from"@playwright/test";test("reveals ship",async({page})=>{await page.goto("/games/106-battleship-logic/");for(let i=0;i<3;i++)await page.locator("#board button").nth(i).click();await expect(page.locator("#status")).toHaveText("Ship found!")});
