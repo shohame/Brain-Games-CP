@@ -1,0 +1,1 @@
+export const gameTranslations={en:{title:"Binary Puzzle",rules:"Fill 0 and 1 with three of each per row/column, no triples and no duplicate lines.",restart:"Restart",solved:"Puzzle solved!",home:"All games"},he:{title:"חידת בינארי",rules:"מלאו 0 ו-1 בשלושה מכל סוג בשורה/עמודה, בלי שלישייה ובלי שורות כפולות.",restart:"התחלה מחדש",solved:"החידה נפתרה!",home:"כל המשחקים"}};

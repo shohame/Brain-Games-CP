@@ -38,7 +38,7 @@ Status values: pending, in_progress, blocked, complete. Only complete games are 
 | 030 | Akari | akari | Logic grids | complete | Place lamps in white squares, light all white cells, obey numbered walls and avoid lamps illuminating each other. |
 | 031 | Tents and Trees | tents-and-trees | Logic grids | complete | Pair each tree with one orthogonal tent, tents never touch including diagonally, obey row and column counts. |
 | 032 | Skyscrapers | skyscrapers | Logic grids | complete | Fill Latin-square heights to satisfy the numbers of visible buildings from each edge. |
-| 033 | Binary Puzzle | binary-puzzle | Logic grids | pending | Fill with two symbols, balanced rows/columns, no three consecutive identical symbols, no duplicate rows/columns. |
+| 033 | Binary Puzzle | binary-puzzle | Logic grids | complete | Fill with two symbols, balanced rows/columns, no three consecutive identical symbols, no duplicate rows/columns. |
 | 034 | Star Battle | star-battle | Logic grids | pending | Place fixed-count stars in rows, columns and regions; stars cannot touch including diagonally. |
 | 035 | Masyu | masyu | Logic grids | pending | Draw a single loop that turns at black circles and goes straight through white circles with prescribed adjacent turns. |
 | 036 | Shikaku | shikaku | Logic grids | pending | Partition into nonoverlapping rectangles each containing exactly one clue indicating its area. |

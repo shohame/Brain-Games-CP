@@ -383,5 +383,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"033",
+    "slug":"binary-puzzle",
+    "title":{"en":"Binary Puzzle","he":"חידת בינארי"},
+    "description":{"en":"Fill 0 and 1 with balanced, nonrepeating runs.","he":"מלאו 0 ו-1 בריצות מאוזנות וללא שלוש זהים."},
+    "category":"Logic grids",
+    "path":"games/033-binary-puzzle/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
