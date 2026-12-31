@@ -1329,5 +1329,16 @@
     "status":"complete",
     "difficulty":["easy","medium","hard"],
     "modes":["solo"]
+  },
+  {
+    "id":"119",
+    "slug":"toads-and-frogs",
+    "title":{"en":"Toads and Frogs","he":"קרפדות וצפרדעים"},
+    "description":{"en":"Swap two groups on a line with moves or jumps.","he":"החליפו שתי קבוצות על קו עם צעדים או קפיצות."},
+    "category":"Additional classics",
+    "path":"games/119-toads-and-frogs/index.html",
+    "status":"complete",
+    "difficulty":["easy","medium","hard"],
+    "modes":["solo"]
   }
 ]
